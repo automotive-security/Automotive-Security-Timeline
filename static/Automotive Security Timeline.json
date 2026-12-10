@@ -3133,7 +3133,7 @@
             },
             "text": {
                 "headline": "Qilin勒索软件组织攻击电装公司(Denso)并泄露300GB数据",
-                "text": "2026年4月24日,Qilin勒索软件组织在其暗网博客上宣布攻击了日本汽车零部件巨头电装公司(Denso Corporation),并公开了大量窃取的数据。截至4月28日,该帖子已获得5672次浏览。<br/><br/>攻击详情:<br/>· 攻击者从多个内部服务器窃取了约300GB数据<br/>· 数据已被打包为多个tar/tar.gz文件并公开下载<br/>· 受影响服务器包括:172.26.0.228、172.26.0.62、172.26.28.130<br/>数据泄露详情:<br/>· 172.26.0.228:约115GB,分5个压缩包<br/>· 172.26.0.62:约116GB,分5个压缩包<br/>· 172.26.28.130:约80GB+175MB"
+                "text": "2026年4月24日,Qilin勒索软件组织在其暗网平台上宣布攻击了日本汽车零部件巨头电装公司(Denso Corporation),并公开了大量窃取的数据。截至4月28日,该帖子已获得5672次浏览。<br/><br/>攻击详情:<br/>· 攻击者从多个内部服务器窃取了约300GB数据<br/>· 数据已被打包为多个tar/tar.gz文件并公开下载<br/>· 受影响服务器包括:172.26.0.228、172.26.0.62、172.26.28.130<br/>数据泄露详情:<br/>· 172.26.0.228:约115GB,分5个压缩包<br/>· 172.26.0.62:约116GB,分5个压缩包<br/>· 172.26.28.130:约80GB+175MB"
             },
             "start_date": {
                 "month": "4",
@@ -3269,11 +3269,96 @@
             },
             "text": {
                 "headline": "卡巴斯基发现首个针对车机的Android恶意软件攻击活动: 兜风车机遭MoYu Group恶意软件感染",
-                "text": "2026年6月,卡巴斯基安全研究员 Dmitry Kalinin 在监测 Android 威胁时发现一种针对车载信息娱乐系统(Head Unit)的新型 Android 恶意软件。该恶意软件利用 DoFun 品牌车机固件中的内置更新机制进行传播。卡巴斯基称,这是首个有记录的专门针对车机的 Android 恶意软件感染案例,其攻击链针对车机环境进行了专门设计。卡巴斯基认为该活动与 MoYu Group 存在较强关联,该组织被认为与 BADBOX 僵尸网络平台存在关联。<br/><br/>该恶意软件采用多阶段下载器架构,最终目的包括广告欺诈和构建代理僵尸网络。攻击首先利用车机中的合法系统应用 TWCore。该应用原本用于数据收集、分析以及车机软件更新,但攻击者通过 MQTT 消息代理 cardoor.cn 向其发送恶意指令,使车机下载并安装恶意 APK。<br/><br/>整个感染链主要分为三个阶段:<br/><br/>· 阶段1:JarService 投放器: 负责初始载荷投放,并通过 XOR 加密方式隐藏后续恶意代码。<br/>· 阶段2:加载器: 启动后向 C2 服务器上报设备信息,并进一步下载第三阶段载荷。<br/>- 阶段3:点击器及反向代理加载器<br/>最终实现广告点击欺诈、代理流量转发等功能,使受感染车机成为广告欺诈节点和代理僵尸网络的一部分。<br/><br/>目前,DoFun 厂商已收到卡巴斯基的安全通报,并表示相关安全问题已经修复。"
+                "text": "2026年6月,卡巴斯基安全研究员 Dmitry Kalinin 在监测 Android 威胁时发现一种针对车载信息娱乐系统(Head Unit)的新型 Android 恶意软件。该恶意软件利用 DoFun 品牌车机固件中的内置更新机制进行传播。卡巴斯基称,这是首个有记录的专门针对车机的 Android 恶意软件感染案例,其攻击链针对车机环境进行了专门设计。卡巴斯基认为该活动与 MoYu Group 存在较强关联,该组织被认为与 BADBOX 僵尸网络平台存在关联。<br/><br/>该恶意软件采用多阶段下载器架构,最终目的包括广告欺诈和构建代理僵尸网络。攻击首先利用车机中的合法系统应用 TWCore。该应用原本用于数据收集、分析以及车机软件更新,但攻击者通过 MQTT 消息代理 cardoor.cn 向其发送恶意指令,使车机下载并安装恶意 APK。<br/><br/>整个感染链主要分为三个阶段:<br/>· 阶段1:JarService 投放器: 负责初始载荷投放,并通过 XOR 加密方式隐藏后续恶意代码。<br/>· 阶段2:加载器: 启动后向 C2 服务器上报设备信息,并进一步下载第三阶段载荷。<br/>· 阶段3:点击器及反向代理加载器<br/>最终实现广告点击欺诈、代理流量转发等功能,使受感染车机成为广告欺诈节点和代理僵尸网络的一部分。<br/><br/>目前,DoFun 厂商已收到卡巴斯基的安全通报,并表示相关安全问题已经修复。"
             },
             "start_date": {
                 "month": "8",
                 "day": "21",
+                "year": "2026"
+            },
+            "group": "event"
+        },
+             {
+            "media": {
+                "caption": "<a href=\"https://www.autonews.ru/news/6ae87edd9a79478d050ecab3\">Autonews</a>",
+                "credit": "<a href=\"\"></a>",
+                "url": "static/images/Li Auto hijack.webp"
+            },
+            "text": {
+                "headline": "理想汽车在俄车主主账号遭盗取勒索：车辆功能被锁索要解锁费",
+                "text": "2026年11月2日，俄罗斯汽车媒体 autonews.ru 曝光针对在俄 理想（Li Auto） 车主的主账号盗取勒索事件。攻击者劫持车主 App 主账号（等同数字钥匙）后，车辆出现熄屏、空调与远程功能锁死，部分车辆无法启动，车机弹出中文提示“请先激活”；随后攻击者联系车主索要解锁费。俄罗斯官方经销商 Sinomach Auto 已确认事件；车主俱乐部联合创始人称已知约 20 名受害者，实际规模可能数倍。该事件为 2025 年夏季首波之后的第二轮，勒索金额从当时的 20万–25万卢布 降至 3.5万–4.5万卢布，呈“流水线化”走量特征；当时有效的 eSender 虚拟号注册防御已被绕过，正规付费号码的账号仍可经官方流程被改绑。<br/><br/>攻击链：攻击者先从泄露的保险数据库通过 VIN 定位车主，再通过两种路径完成账号接管：其一，伪造文件向运营商补办 SIM 卡；其二，诱导车主将验证码交给“语言修改/刷机”服务商。全程 无需接触车辆，也无需利用车机或云端漏洞，即可通过合规流程实现实质接管。已知最早案例为一位 L7 车主于10月28日中招。俄媒 Techora 称 极氪（ZEEKR） 车主亦被同一波波及，勒索金额至 8万卢布；CNews 于11月3日报道称暂无可靠防护手段。<br/><br/>该事件的核心风险在于车联账户体系等同车辆控制权：攻击者无需漏洞利用，仅凭 VIN、车主身份信息、SIM 补办或验证码诱导即可完成账号接管，进而对车辆实施远程锁死、功能禁用和勒索。其影响不限于理想品牌，极氪车主被波及表明同一攻击手法可跨品牌复用。"
+            },
+            "start_date": {
+                "month": "11",
+                "day": "2",
+                "year": "2026"
+            },
+            "group": "event"
+    },
+        {
+            "media": {
+                "caption": "<a href=\"http://incptbug3ziqym4rhgsj7h7hbpzt3v4ympcf42gsdb5haqq237fziaad.onion/\">AutoZone-Inception</a>",
+                "credit": "<a href=\"http://2xigbbzpbgtqvgjtqfcbv23gjyf6qq3br2ogmntfgwh2u5fanii7egid.onion/autozone/\">Leaked</a>",
+                "url": "static/images/AutoZone-Inception_202611.png"
+            },
+            "text": {
+                "headline": "AutoZone遭勒索组织Inception攻击，22GB数据泄露",
+                "text": "2026年11月19日，Inception勒索组织在其暗网泄露站点列出美国汽车零部件零售商AutoZone，声称窃取约22 GB、23,562个文件，并在勒索期限结束后将条目标记为已泄露。该组织称数据包含827个ServiceNow事件文件夹与操作手册，涉及LDAP登录、AZ Rewards会员问题、PayPal订单失败、Cisco联络中心中断、巴西与墨西哥门店中断、GitLab许可问题以及GlobalProtect VPN配置。<br/><br/>Inception 是 2026 年 11 月新观测到的数据勒索组织，惯用电话社工配合仿冒“法律通知”页面，窃取 Okta 单点登录凭证并诱导受害者批准 MFA。其仿冒域名 legal-autozone.com 在 AutoZone 数据泄露事件首次公开披露前三天完成注册，符合该组织一贯的诱饵域名注册模式。"
+            },
+            "start_date": {
+                "month": "11",
+                "day": "19",
+                "year": "2026"
+            },
+            "group": "event"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"http://incptbug3ziqym4rhgsj7h7hbpzt3v4ympcf42gsdb5haqq237fziaad.onion/\">Inception-Lucid</a>",
+                "credit": "<a href=\"http://2xigbbzpbgtqvgjtqfcbv23gjyf6qq3br2ogmntfgwh2u5fanii7egid.onion/lucidmotors/\">Leaked</a>",
+                "url": "static/images/Lucid-Inception-202611.png"
+            },
+            "text": {
+                "headline": "Lucid Motors遭勒索组织Inception攻击：58GB数据泄露",
+                "text": "2026年11月21日，新兴勒索团伙 Inception 将美国电动汽车制造商 Lucid Motors 列入其暗网泄露站点，状态标记为 “leaked”（已泄露），赎金期限已过。该团伙声称窃取约 58 GB、79,303 个文件，内容涉及 SAP 服务账号与邮件分发列表、SAP 权限开通文档、供应商数据迁移模板、人力资源与 401(k) 资料、员工股权材料、电池回收与废料成本估算、采购流程、Lucid Air 测试车队 VIN、Atlassian API 令牌以及 30 多个供应商域名。上述规模与数据类别均为团伙单方面声称，尚未获 Lucid Motors 或独立取证验证。<br/><br/>Inception 于 2026年11月后首次出现，短期内以同类手法攻击了AutoZone、 AMD、百事等企业。"
+            },
+            "start_date": {
+                "month": "11",
+                "day": "12",
+                "year": "2026"
+            },
+            "group": "event"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"http://aoqinwwrizxbrwm3qb6l4jzgujgmcetp4jaug7fqylbf3xcwqwzvbuid.onion/\">Aoqin-GaoFa<a>",
+                "credit": "<a href=\"\"></a>",
+                "url": "static/images/Gaofa-AOQIN-202612.png"
+            },
+            "text": {
+                "headline": "宁波高发遭勒索组织Aoqin攻击：300GB数据泄露(含合同与客户数据）",
+                "text": "2026年12月1日，勒索组织 Aoqin 将中国汽车零部件供应商宁波高发汽车控制系统股份有限公司（证券代码 603788）列入其泄露站点，声称窃取约 300GB 数据，内容涉及合同与客户数据、机密与商业秘密、技术数据以及个人数据，状态为谈判中，并要求公司在2026年12月8日03:20 UTC 前联系，否则公开全部数据。数据泄露证明示例截图中包括，VMWARE EXSI 管理后台、SVN 文件服务器、员工电脑桌面截图等。<br/><br/>宁波高发成立于1999年，主营电子换挡器与执行器、AT/CVT/DCT/AMT 换挡器、电子油门与制动踏板、控制拉索、电动空调压缩机等，客户覆盖一汽-大众、上汽大众、上汽通用、上汽通用五菱、江铃福特、吉利、长城、长安、比亚迪、蔚来、小鹏、奇瑞、江淮等30余家整车厂。"
+            },
+            "start_date": {
+                "month": "12",
+                "day": "1",
+                "year": "2026"
+            },
+            "group": "event"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"http://everestndkvzcibcje2cqxhre2hmmybl3rn2gwzwsblz7gx6uryn5rad.onion/news/toyota\">Everst-Toyota</a>",
+                "credit": "<a href=\"https://newsroom.toyota.co.id/news/pengungkapan-data-operasional-perusahaan-tanpa-izin?trk=public_post_comment-text\">Official TMMIN statement</a>",
+                "url": "static/images/Toyota-Everest-202612.png"
+            },
+            "text": {
+                "headline": "丰田印尼TMMIN遭勒索组织Everest勒索：1.8TB运营数据泄露",
+                "text": "2026年12月4日，勒索团伙 Everest 在其泄露站点挂牌丰田印尼制造公司 PT Toyota Motor Manufacturing Indonesia（TMMIN），声称窃取约 1.8TB 内部数据，涵盖运营资料、车辆开发与生产计划、发动机与电池、软件开发、质量测试、供应商与合同、财务及客户交付记录，并威胁在五至六天内公开。12月6日，TMMIN 向印尼媒体确认遭网络攻击并发生运营数据泄露，称攻击已被局部控制、关键信息与消费者个人数据未泄露。<br/><br/>勒索组织声称，窃取的数据为 1,823.14 GB、741,099 个文件，其中印尼 1,677.85 GB / 644,475 文件、马来西亚 145.29 GB / 96,624 文件，类别覆盖工厂运营与质量记录、车辆开发与生产计划、发动机/电池/CAD 工装、采购合同财务审计、软件源码与 IT 系统（SPRINTS、Brug、Scanner Hub、TVECS/PBIS、机器人程序）及员工门户/差旅/实验室数据；敏感数据方面，印尼部分统计有 14,286 个去重邮箱、4,140 行姓名+出生日期（2,480 个组合）、6 个 KTP、护照图片及薪资册，马来西亚部分统计有 381,139 个去重 VIN，其中 65,459 个 VIN 关联客户姓名/公司/客户代码、53,498 个去重客户代码，并含地址、电话、邮箱、NRIC 等字段，264,921 个登记 VIN 均标为马来西亚。"
+            },
+            "start_date": {
+                "month": "12",
+                "day": "4",
                 "year": "2026"
             },
             "group": "event"
