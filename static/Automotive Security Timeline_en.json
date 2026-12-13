@@ -2962,8 +2962,8 @@
                 "url": "static/images/Luxshare_ransomHouse.png"
             },
             "text": {
-                "headline": "Luxshare Attacked by Ransomware Group RansomHouse, Large Volume of Sensitive Data Leaked",
-                "text": "In January 2026, the ransomware group RansomHouse claimed on its dark web portal that on December 15, 2025, it stole and encrypted a large volume of confidential data from Luxshare Precision. The data covered 3D models, 2D engineering drawings, PCB design files, and more. It also involved R&D and production information protected under non-disclosure agreements (NDA) for top-tier clients including Apple, Nvidia, Tesla, LG, and Geely. The group provided samples of the stolen data, covering multiple areas including product design, manufacturing processes, IT management, and project documentation. RansomHouse accused the IT department of attempting to conceal the incident and strongly demanded that management contact them directly."
+                "headline": "Luxshare-ICT Targeted by RansomHouse, with Large Volumes of Sensitive Data Allegedly Leaked",
+                "text": "In January 2026, the ransomware group RansomHouse claimed on its dark-web portal that it had stolen and encrypted a large volume of confidential data from Luxshare-ICT on December 15, 2025. The data reportedly included 3D models, 2D engineering drawings, and PCB design files. It also allegedly contained R&D and production information belonging to major customers protected by non-disclosure agreements, including Apple, Nvidia, Tesla, LG, and Geely. RansomHouse provided samples of the stolen data, which covered product design, manufacturing processes, IT management, and project documentation. The group accused Luxshare-ICT's IT department of attempting to conceal the incident and urged senior management to contact it directly."
             },
             "start_date": {
                 "month": "1",
@@ -2974,13 +2974,13 @@
         },
         {
             "media": {
-                "caption": "<a href=\"http://ransomocmou6mnbquqz44ewosbkjk3o5qjsl3orawojexfook2j7esad.onion/news/Nissan/\">Nissan_Everest</a>",
+                "caption": "<a href=\"http://ransomocmou6mnbquqz44ewosbkjk3o5qjsl3orawojexfook2j7esad.onion/news/Nissan/\">Nissan-Everest</a>",
                 "credit": "<a href=\"\"></a>",
                 "url": "static/images/nissan_everest_20260110.png"
             },
             "text": {
-                "headline": "Nissan Attacked by Ransomware Group Everest, Large Volume of Sensitive Data Leaked",
-                "text": "In January 2026, the ransomware group Everest claimed to have stolen 900GB of data from Nissan, including approximately 60,000 TXT files, 17,000 CSV files, 31,000 PDF files, and 47,000 XLS files. This included customer claims records, dealership and sales operations data, financial data, and more."
+                "headline": "Nissan Targeted by Everest Ransomware Group; 900 GB of Data Allegedly Stolen",
+                "text": "In January 2026, the ransomware group Everest claimed to have stolen 900 GB of data from Nissan. The data reportedly included approximately 60,000 TXT files, 17,000 CSV files, 31,000 PDF files, and 47,000 XLS files, including customer claims records, dealer and sales operations data, and financial information."
             },
             "start_date": {
                 "month": "1",
@@ -2991,13 +2991,30 @@
         },
         {
             "media": {
+                "caption": "<a href=\"https://security.science/blog/charging-station-tls\">Who Actually Uses TLS? Measuring Charging Station Security in Germany</a>",
+                "credit": "<a href=\"https://arxiv.org/abs/2605.22151\">Market-Analysis-Driven Methodology for Assessing Charging Station Cybersecurity</a>",
+                "url": "static/images/German-CCS-TLS-statistic.png"
+            },
+            "text": {
+                "headline": "Study of German CCS Fast-Charging Security Finds TLS Enabled at Only 27.4% of Charging Points",
+                "text": "The Security in Mobility team at Ingolstadt University of Applied Sciences (THI) published a cybersecurity assessment of Germany's CCS DC fast-charging network, focusing on the deployment of TLS encryption in actual charging communications. The researchers sampled combinations of charge point operators (CPOs) and charging-station manufacturers, conducted on-site communication tests on representative devices, and extrapolated the results to other devices with the same operator-manufacturer combinations. According to data from December 2025, Germany had 44,313 CCS charging points, of which 40,949 had identifiable manufacturer information. The study's coverage represented 51.9% of all CCS charging points in Germany.<br/><br/>The tests found that 100% of the charging stations in scope supported DIN SPEC 70121 and more than 90% supported ISO 15118-2, but only 27.4% enabled TLS encryption in actual charging communications. The researchers also identified differences in TLS configuration for equipment from the same manufacturer across operator networks. For example, EnBW and Aral both use Alpitronic equipment, but the tested devices differed in whether TLS was enabled. The team also released operator-manufacturer mappings, packet captures, device test information, and supporting tools to facilitate reproduction and further analysis."
+            },
+            "start_date": {
+                "month": "1",
+                "day": "16",
+                "year": "2026"
+            },
+            "group": "vulnerability"
+        },
+        {
+            "media": {
                 "caption": "<a href=\"https://www.zerodayinitiative.com/blog/2026/1/21/pwn2own-automotive-2026-day-one-results\">Results</a>",
                 "credit": "<a href=\"https://www.zerodayinitiative.com/Pwn2OwnAuto2026Rules.html\">Pwn2Own Automotive 2026 Rules</a>",
                 "url": "static/images/pwn2own_automotive_2026.webp"
             },
             "text": {
-                "headline": "Pwn2Own Automotive 2026 Concludes, 49 Zero-Days Disclosed",
-                "text": "The three-day (January 21-23, 2026) Pwn2Own Automotive security competition concluded in Tokyo. This edition awarded a total of $1,047,000 in prizes, with participants collectively disclosing 76 zero-day vulnerabilities.<br/><br/>Notably, the Fuzzware.io team secured the Master of Pwn title with $215,000 in winnings and 28 points, based on multiple high-quality vulnerability exploits.<br/>ZDI published the target scope for PWN2OWN Automotive 2026, including vehicles, head units, charging stations, and in-vehicle operating systems.<br/>· Vehicles: Tesla<br/>· Head Units: Sony XAV-9500ES, Alpine iLX-F511, Kenwood DNR1007XR<br/>· Charging Stations: Alpitronic HYC50, ChargePoint Home Flex (Model CPH50-K), Phoenix Contact CHARX SEC-3150, Ford Connected Charge Station, Grizzl-E Smart 40A, EMPORIA Pro Charger Level 2, Tesla Universal Wall Connector, Autel MaxiCharger AC Elite Home 40A EV Charger, Ubiquiti Connect EV Station Pro<br/>· Charging Communication Protocol: OCPP Compliance Test Tool (OCTT)<br/>· In-Vehicle Operating Systems: AGL, QNX, Android Automotive OS<br/><br/>In this competition, Tesla and all head units were fully compromised; most charging stations were compromised, AGL was compromised; QNX and Android Automotive OS had no teams attempting challenges.<br/>· Synacktiv achieved a full compromise of the Tesla in-vehicle infotainment system via a USB attack by chaining two vulnerabilities (an information disclosure vulnerability and an out-of-bounds write vulnerability).<br/>· Synacktiv achieved a contactless compromise using the charging station's NFC near-field communication interface, using only a single NFC card tap on the Autel MaxiCharger AC Elite Home 40A charger to trigger a stack buffer overflow vulnerability, directly compromising the system's core functions.<br/>· Multiple teams directly exploited the physical connection between charging connectors and charging stations, sending maliciously crafted data and signals to devices to achieve reverse intrusion. Some could even initiate attacks from the vehicle side, modifying charging stations through the charging connection to achieve bidirectional communication attacks.<br/>· Fundamental security flaws in charging stations provided exploitable conditions for potential attacks, with hardcoded credentials and communication protocol security vulnerabilities being the most prominent. The SKShieldus 299 team, when testing the Grizzl-E Smart 40A charging station, exploited a hardcoded credentials vulnerability (CWE-798) to directly bypass authentication and achieve code execution. On the other hand, the mainstream charging station communication protocol OCPP lacks strict bidirectional authentication and data encryption mechanisms, making it a high-risk point for protocol injection and man-in-the-middle attacks. The Fuzzware.io team successfully compromised the Autel MaxiCharger by combining authentication missing (CWE-306) and signature verification bypass (CWE-347) issues."
+                "headline": "Pwn2Own Automotive 2026 Concludes with 76 Zero-Days Reported",
+                "text": "The three-day Pwn2Own Automotive 2026 competition concluded in Tokyo after running from January 21 to 23, 2026. The event awarded a total of US$1,047,000, and participants reported 76 zero-day vulnerabilities.<br/><br/>The Fuzzware.io team won Master of Pwn with US$215,000 in prize money and 28 points, based on multiple successful exploits.<br/>ZDI published the list of targets for Pwn2Own Automotive 2026, covering vehicles, infotainment systems, charging stations, and automotive operating systems:<br/>· Vehicle: Tesla<br/>· Infotainment systems: Sony XAV-9500ES, Alpine iLX-F511, and Kenwood DNR1007XR<br/>· Charging stations: Alpitronic HYC50, ChargePoint Home Flex (Model CPH50-K), Phoenix Contact CHARX SEC-3150, Ford Connected Charge Station, Grizzl-E Smart 40A, EMPORIA Pro Charger Level 2, Tesla Universal Wall Connector, Autel MaxiCharger AC Elite Home 40A EV Charger, and Ubiquiti Connect EV Station Pro<br/>· Charging communication protocol: OCPP Compliance Test Tool (OCTT)<br/>· Automotive operating systems: AGL, QNX, and Android Automotive OS<br/><br/>During the event, all challenged Tesla and infotainment targets were compromised; most charging stations and AGL were also compromised. No team attempted the QNX or Android Automotive OS targets.<br/>· In a USB attack against Tesla's infotainment system, Synacktiv chained two vulnerabilities—an information disclosure flaw and an out-of-bounds write—to achieve a complete compromise.<br/>· Synacktiv used the NFC interface of an Autel MaxiCharger AC Elite Home 40A to achieve contactless compromise. A simple tap with an NFC card triggered a stack-based buffer overflow and enabled control of core system functions.<br/>· Several teams used the physical connection between charging cables and charging stations to send maliciously crafted data and signals. These attacks enabled reverse access into the equipment; some demonstrated attacks initiated from the vehicle side and carried over the charging connection, enabling bidirectional communication attacks.<br/>· Fundamental security weaknesses in charging stations provided opportunities for exploitation, particularly hard-coded credentials and insecure communication protocols. When testing a Grizzl-E Smart 40A, the SKShieldus 299 team exploited hard-coded credentials (CWE-798) to bypass authentication and execute code. The widely used OCPP protocol also lacks strict mutual authentication and data encryption, creating risks of protocol injection and man-in-the-middle attacks. The Fuzzware.io team compromised an Autel MaxiCharger by chaining issues including missing authentication (CWE-306) and signature verification bypass (CWE-347)."
             },
             "start_date": {
                 "month": "1",
@@ -3013,8 +3030,25 @@
                 "url": "static/images/reversing-one-of-the-most-common-chinese-commercial-rolling-codes-poc.png"
             },
             "text": {
-                "headline": "Commercial Rolling Code RKES System Contains Critical Security Vulnerabilities Leading to Unauthorized Vehicle Unlocking",
-                "text": "Security researcher Danilo Erazo conducted reverse engineering analysis on an OEM vehicle anti-theft system (model KE700/KE700+) manufactured by Chinese company MICCA AUTO ELECTRONICS CO., LTD. (No. 2 Longzhu, Shangtang Road, Zhongshan City, Guangdong), discovering multiple critical security vulnerabilities in the Remote Keyless Entry System (RKES).<br/><br/>This system is widely sold in automotive aftermarket markets across Latin America, Central America, Europe, and Asia.<br/>The research found that rolling code frames are unencrypted, using only a 6-bit random number (only 64 possible values), which can be brute-forced within 1 minute; a RollBack vulnerability exists, allowing attackers to replay old rolling codes for replay attacks; and keys can be fully cloned.<br/><br/>This incident exposed the lack of security regulation for aftermarket automotive components, with a large number of vehicles using such insecure aftermarket RKES systems facing theft risk."
+                "headline": "Serious Vulnerabilities in Commercial RKES Rolling-Code System Could Allow Unauthorized Vehicle Unlocking",
+                "text": "Security researcher Danilo Erazo reverse-engineered the KE700/KE700+ OEM vehicle anti-theft systems manufactured by MICCA AUTO ELECTRONICS CO., LTD. (No. 2 Longzhu, Shangtang Road, Zhongshan, Guangdong, China) and identified multiple serious vulnerabilities in the remote keyless entry system (RKES).<br/><br/>The system is widely sold in the automotive aftermarket in Latin America, Central America, Europe, and Asia.<br/>The research found that rolling-code frames are unencrypted and use only a six-bit random value, leaving just 64 possible values that can be brute-forced in under a minute. A rollback vulnerability also allows attackers to replay old rolling codes, and the key can be cloned completely.<br/><br/>The findings highlight a lack of security oversight for aftermarket automotive components. Vehicles fitted with large numbers of insecure aftermarket RKES products may be at risk of theft."
+            },
+            "start_date": {
+                "month": "2",
+                "day": "9",
+                "year": "2026"
+            },
+            "group": "vulnerability"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://plaxidityx.com/blog/blog-post/how-your-ev-charging-port-can-be-used-to-steal-your-car/\">How Your EV Charging Port Can Be Used to Steal Your Car</a>",
+                "credit": "<a href=\"\"></a>",
+                "url": "static/images/PlaxidityX-EVCC-VULN.png"
+            },
+            "text": {
+                "headline": "PlaxidityX Reports EV Charging-Interface Vulnerabilities and a Vehicle-Takeover Attack Path",
+                "text": "On February 9, 2026, researcher Shaked Delara of PlaxidityX (formerly Argus) Threat Labs published research on electric-vehicle charging interfaces, disclosing three security issues in electric vehicle communication controllers (EVCCs), charging-station software, and an operator backend.<br/>· CVE-2025-27071: The SLAC protocol implementation in the open-source project open-plc-utils does not validate the number of data groups in a message, resulting in a stack-based buffer overflow. The issue affects PLC communication components in vehicles and charging equipment.<br/>· CVE-2024-37310: The V2GTP protocol parser in the EvseV2G module of the open-source EVerest charging framework contains an integer overflow that can lead to a heap-buffer overflow and remote code execution. Its CVSS score is 9.0.<br/>· A misconfiguration in a Spring Boot administrative function on a charging-operator backend allows attackers to access a JVM heap-dump endpoint and obtain passwords, keys, internal code, vehicle VINs, and other information from server memory.<br/><br/>The research further examined an attack path from an external charging interface into the in-vehicle network. After exploiting an EVCC vulnerability to obtain code execution, an attacker could use the EVCC's connection to the vehicle CAN network to send arbitrary CAN messages and potentially bypass the electronic anti-theft mechanism, unlocking the doors and starting the vehicle. The study treats the charging interface as an external attack surface and analyzes security boundaries between charging-communication components and the in-vehicle network."
             },
             "start_date": {
                 "month": "2",
@@ -3030,8 +3064,8 @@
                 "url": "static/images/SAIC_Beast_ransomware.png"
             },
             "text": {
-                "headline": "SAIC Motor Suffers Ransomware Attack, 700GB of R&D and Management Documents Leaked",
-                "text": "On February 24, the ransomware group \"BEAST LEAKS\" published information on its dark web portal claiming to have obtained approximately 700GB of internal data from SAIC Motor Corporation, displaying screenshots of sample files. According to the publicly accessible page content, the materials involve the R&D General Institute, Passenger Vehicle Company, and brands including Shangjie, Roewe, MG, and Zhiji, while also covering workshop management and information system departments. The samples showed content including R&D project documents, technical review presentations, production system manuals, information system deployment files, financial documents, server directory structures, and employee management materials.<br/><br/>The leaked data included: R&D and project management materials, including vehicle model planning schedules, software architecture documents, project initiation presentations, system design review materials, overall vehicle project management documents, as well as body process documents, workshop management regulations, and control procedures; system and operations materials, including \"System Deployment Manual,\" \"eMES System Production Operation Manual,\" \"System Integration Document Summary,\" and other documents; server and deployment files, including middleware installation packages and application deployment packages such as design-service.war, ROOT.war, dist.zip, and the SAIC design website installation package; internal management and human resources materials, including attendance files, employee resignation handover documents, performance operation manuals, outstanding team materials, and more; additionally, after-sales claims process documents, meeting minutes, business system-related materials, and project investment budget documents."
+                "headline": "SAIC Motor Hit by Ransomware Attack; 700 GB of R&D and Management Files Allegedly Exposed",
+                "text": "On February 24, the ransomware group BEAST LEAKS claimed on its dark-web portal that it had obtained approximately 700 GB of internal data from SAIC Motor Corporation and displayed screenshots of sample files. According to the group's public post, the materials involved the R&D General Institute, the passenger-vehicle business, and brands including Shangjie, Roewe, MG, and IM Motors. They also covered workshop management and information-systems departments. The samples reportedly included R&D project documents, technical review presentations, production-system manuals, information-system deployment files, financial documents, server directory structures, and employee management materials.<br/><br/>The alleged leaked data included R&D and project-management materials such as vehicle program schedules, software architecture documents, project initiation presentations, system design review materials, whole-vehicle project management files, body manufacturing process documents, workshop management rules, and control procedures. IT and operations materials included system deployment manuals, eMES production-operation manuals, and system integration documentation. Server and deployment files included middleware installers and application packages such as design-service.war, ROOT.war, dist.zip, and installation packages for SAIC's design website. Internal management and HR materials reportedly included attendance records, employee departure handover documents, performance-management manuals, and materials about outstanding teams. Other files included after-sales claims procedures, meeting minutes, business-system documentation, and project investment budgets."
             },
             "start_date": {
                 "month": "2",
@@ -3047,8 +3081,8 @@
                 "url": "static/images/Estra_Automotive-INC_Ransom.png"
             },
             "text": {
-                "headline": "Estra Automotive Hit by Ransomware Attack",
-                "text": "On March 7, 2026, the ransomware group INC Ransom published attack information about automotive supplier Estra Automotive on its dark web leak site. Estra Automotive is an international automotive supplier with approximately $250 million in annual revenue, specializing in the development and manufacturing of vehicle thermal management components and systems. Its products cover HVAC systems, heat exchangers, and engine cooling solutions, with clients including multiple global automakers.<br/><br/>The attackers claimed to have encrypted the company's data and published partial evidence to prove the intrusion."
+                "headline": "Estra Automotive Targeted by Ransomware",
+                "text": "On March 7, 2026, the ransomware group INC Ransom posted information about an attack on automotive supplier Estra Automotive on its dark-web leak site. Estra Automotive is an international automotive supplier with annual revenue of approximately US$250 million. It specializes in developing and manufacturing vehicle thermal-management components and systems, including HVAC systems, heat exchangers, and engine-cooling solutions, and serves multiple global automakers.<br/><br/>The attackers claimed to have encrypted the company's data and published some evidence to support their claim of intrusion."
             },
             "start_date": {
                 "month": "3",
@@ -3064,8 +3098,8 @@
                 "url": "static/images/xpl0itrs_BMW.png"
             },
             "text": {
-                "headline": "BMW Group Internal System Data Breach",
-                "text": "In March 2026, the hacker group xpl0itrs posted a BMW Group data leak sale listing on the dark web forum Spear.cx. The leaked data covered virtually all internal system mappings of the BMW Group, including dealership information, employee and customer PII data, Root PEM certificates, AWS Lambda log injection endpoints, VIN query capabilities, and more.<br/><br/>In addition to BMW, the data also affected over 40 automotive brands including Abarth, Alfa Romeo, Audi, Cadillac, Chevrolet, Citroen, Corvette, Cupra, Dacia, DS, Fiat, Ford, GM, Honda, Hyundai, Jaguar, Jeep, Kia, Lada, Land Rover, Mazda, Mercedes-Benz, MG, MINI, Mitsubishi, Nissan, Opel, Peugeot, Porsche, Renault, Seat, Skoda, Subaru, Suzuki, Toyota, Volkswagen, Tesla, Volvo, and Polestar. Pricing-wise, dealership documents alone were listed at $1,500, with the complete data package priced at $30K."
+                "headline": "BMW Group Internal-System Data Allegedly Leaked",
+                "text": "In March 2026, the hacking group xpl0itrs posted an advertisement on the dark-web forum Spear.cx offering data allegedly stolen from BMW Group. The dataset reportedly mapped nearly all of the group's internal systems and included dealer information, personally identifiable information (PII) relating to employees and customers, root PEM certificates, AWS Lambda log-injection endpoints, and VIN lookup capabilities.<br/><br/>The post also claimed to include information relating to more than 40 other automotive brands, including Abarth, Alfa Romeo, Audi, Cadillac, Chevrolet, Citroën, Corvette, Cupra, Dacia, DS, Fiat, Ford, GM, Honda, Hyundai, Jaguar, Jeep, Kia, Lada, Land Rover, Mazda, Mercedes-Benz, MG, MINI, Mitsubishi, Nissan, Opel, Peugeot, Porsche, Renault, SEAT, Škoda, Subaru, Suzuki, Toyota, Volkswagen, Tesla, Volvo, and Polestar. The seller reportedly offered dealer documents alone for US$1,500 and the complete dataset for US$30,000."
             },
             "start_date": {
                 "month": "3",
@@ -3081,8 +3115,8 @@
                 "url": "static/images/EV Open Can Mod.png"
             },
             "text": {
-                "headline": "Tesla FSD CAN Bus Feature Activation Bypass Vulnerability",
-                "text": "On March 28, 2026, a security researcher publicly released a project named \"CanFeather\" on GitLab, which enables manual activation of Tesla FSD (Full Self-Driving) functionality through CAN bus message interception and modification. The attacker uses an Adafruit CAN Bus FeatherWing development board (MCP2515/MCP25625 chip, costing approximately $20) connected to the vehicle's X179 connector CAN-H/CAN-L lines to monitor and modify critical CAN frames, achieving the following attacks:<br/>· FSD Feature Activation: Monitors CAN ID 0x3EE/0x3FD, detects when the user enables the \"Traffic Light and Stop Sign Control\" option in the UI, then modifies CAN frame Bit 46 to forcibly activate the FSD feature<br/>· Driver Monitoring Bypass: Clears CAN frame Bit 19 to suppress Nag alerts, rendering hands-on-wheel detection ineffective<br/>· Speed Configuration Injection: Maps speed configuration profiles through following distance settings, or directly injects speed offsets into the CAN bus<br/>· This vulnerability reveals that Tesla CAN bus communication lacks message authentication mechanisms, allowing any device to intervene at low cost and tamper with critical control messages."
+                "headline": "Tesla FSD Activation Bypass Through CAN-Bus Message Manipulation",
+                "text": "On March 28, 2026, security researchers published a project called CanFeather on GitLab. The project demonstrates manual activation of Tesla Full Self-Driving (FSD) functionality by intercepting and modifying CAN-bus messages. The attacker connects an Adafruit CAN Bus FeatherWing development board (with an MCP2515/MCP25625 chip and an approximate cost of US$20) to the CAN-H/CAN-L lines at the vehicle's X179 connector, monitors traffic, and modifies key CAN frames to perform the following actions:<br/>· FSD activation: Monitor CAN IDs 0x3EE/0x3FD and, after detecting that the user has enabled the “Traffic Light and Stop Sign Control” option in the UI, modify bit 46 of a CAN frame to force FSD activation.<br/>· Driver-monitoring bypass: Clear bit 19 of a CAN frame to suppress nag prompts and disable hands-on-wheel detection.<br/>· Speed-configuration injection: Use the following-distance setting to map speed profiles, or directly inject speed offsets onto the CAN bus.<br/>· The vulnerability highlights the lack of message authentication in Tesla's CAN-bus communications, allowing a low-cost external device to connect to the bus and modify critical control messages."
             },
             "start_date": {
                 "month": "3",
@@ -3098,12 +3132,29 @@
                 "url": "static/images/Everest Group_GCSSD_910GB.png"
             },
             "text": {
-                "headline": "Everest Group Ransomware Organization Leaks 910GB of Nissan Data",
-                "text": "On April 1, 2026, the ransomware group Everest Group formally leaked 910GB of data from Nissan GCSSD (Nissan GCSSD). GCSSD is a contractor providing IT services for Nissan and Infiniti dealership networks. The leak involved approximately 2.5 million customer records, covering data from 2013 through January 2026.<br/><br/>Leaked data contents:<br/>· Daily complete dumps of the customer database (September 2020 to January 2026): names, home addresses, emails, phone numbers<br/>· Nissan Financial Services auto loan data (August 2023 to November 2025)<br/>· Service work orders: VIN, vehicle model, mileage, geographic location, cost breakdowns, service advisor names<br/>· Dealership employee data (March 2017 to September 2023)<br/>· Dealer Business System complete source code (487MB)<br/>· Experian authorized data (6.3GB) and InfoUSA consumer data (77MB)<br/>· SAP integration files (3,524 files), Deloitte consulting reports (3.9GB)"
+                "headline": "Everest Publishes 910 GB of Data Allegedly Stolen from Nissan",
+                "text": "On April 1, 2026, the ransomware group Everest published 910 GB of data from Nissan GCSSD. GCSSD is a contractor providing IT services to Nissan and Infiniti dealer networks. The leak reportedly involved approximately 2.5 million customer records dating from 2013 through January 2026.<br/><br/>The leaked data reportedly included:<br/>· Daily full dumps of the customer database (September 2020–January 2026), containing names, home addresses, email addresses, and telephone numbers<br/>· Nissan Financial Services auto-loan data (August 2023–November 2025)<br/>· Repair orders containing VINs, vehicle models, mileage, locations, itemized costs, and service-advisor names<br/>· Dealer employee data (March 2017–September 2023)<br/>· The complete Dealer Business System source code (487 MB)<br/>· Experian licensed data (6.3 GB) and InfoUSA consumer data (77 MB)<br/>· 3,524 SAP integration files and 3.9 GB of Deloitte consulting reports"
             },
             "start_date": {
                 "month": "4",
                 "day": "1",
+                "year": "2026"
+            },
+            "group": "event"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://gas.mercedes-benz.com.eg\">Mercedes-Benz Egypt - German Auto Service (GAS)</a>",
+                "credit": "<a href=\"http://lockbitapt67g6rwzjbcxnww5efpg4qok6vpfeth7wx3okj52ks4wtad.onion/post/33cd3932416d997324162442e6ef7cb8\">LockBit 5.0 - GAS</a>",
+                "url": "static/images/LOCKBIT5-BENZ_GAS.png"
+            },
+            "text": {
+                "headline": "Mercedes-Benz Authorized Dealer in Egypt GAS Targeted by LockBit 5.0; 100.8 GB of Data Allegedly Leaked",
+                "text": "On April 14, 2026, the LockBit 5.0 ransomware group listed GAS (German Auto Service) as a target on its dark-web leak site. GAS is an authorized Mercedes-Benz dealer in Egypt and operates the website gas.mercedes-benz.com.eg. LockBit claimed to have obtained the company's internal data and set April 18, 2026, at 12:43:31 UTC as the ransom-payment deadline. The attackers later published download information, claiming that the leaked data consisted of 28 compressed archive volumes totaling approximately 100.8 GiB, and provided a torrent file."
+            },
+            "start_date": {
+                "month": "4",
+                "day": "14",
                 "year": "2026"
             },
             "group": "event"
@@ -3115,8 +3166,8 @@
                 "url": "static/images/RansomHouse - Jiangsu Zenergy Battery.png"
             },
             "text": {
-                "headline": "RansomHouse Ransomware Group Attacks Jiangsu Zenergy Battery Technologies",
-                "text": "On February 28, 2026, the RansomHouse ransomware group attacked Chinese battery manufacturer Jiangsu Zenergy Battery Technologies Group Co. Ltd., encrypting data and stealing confidential files. RansomHouse accused the company's IT department of concealing the security incident and threatened to publicly leak the data if they were not contacted.<br/><br/>On April 21, 2026, the group publicly announced the ransomware incident on its dark web blog, threatening to leak its confidential data and project documents."
+                "headline": "RansomHouse Targets Jiangsu Zenergy Battery Technologies",
+                "text": "On February 28, 2026, the ransomware group RansomHouse attacked Chinese battery manufacturer Jiangsu Zenergy Battery Technologies Group Co., Ltd., encrypting data and stealing confidential files. RansomHouse accused the company's IT department of concealing the security incident and threatened to publish the stolen data unless the company contacted the group.<br/><br/>On April 21, 2026, the group announced the extortion incident on its dark-web blog and threatened to leak confidential data and project documents."
             },
             "start_date": {
                 "month": "4",
@@ -3132,8 +3183,8 @@
                 "url": "static/images/DENSO-Qilin-RANSOM.png"
             },
             "text": {
-                "headline": "Qilin Ransomware Group Attacks Denso Corporation and Leaks 300GB of Data",
-                "text": "On April 24, 2026, the Qilin ransomware group announced on its dark web blog that it had attacked Japanese auto parts giant Denso Corporation, and published a large volume of stolen data. As of April 28, the post had received 5,672 views.<br/><br/>Attack details:<br/>· The attackers stole approximately 300GB of data from multiple internal servers<br/>· The data was packaged into multiple tar/tar.gz files and made available for public download<br/>· Affected servers included: 172.26.0.228, 172.26.0.62, 172.26.28.130<br/>Data leak details:<br/>· 172.26.0.228: approximately 115GB, split into 5 compressed packages<br/>· 172.26.0.62: approximately 116GB, split into 5 compressed packages<br/>· 172.26.28.130: approximately 80GB + 175MB"
+                "headline": "Qilin Ransomware Group Targets Denso and Publishes 300 GB of Data",
+                "text": "On April 24, 2026, the Qilin ransomware group announced on its dark-web platform that it had attacked Japanese automotive supplier Denso Corporation and published a large volume of allegedly stolen data. By April 28, the post had received 5,672 views.<br/><br/>Attack details:<br/>· The attackers allegedly stole approximately 300 GB of data from multiple internal servers.<br/>· The data was packaged into multiple TAR/TAR.GZ files and made available for download.<br/>· The affected servers were identified as 172.26.0.228, 172.26.0.62, and 172.26.28.130.<br/>Data published:<br/>· 172.26.0.228: approximately 115 GB in five archives<br/>· 172.26.0.62: approximately 116 GB in five archives<br/>· 172.26.28.130: approximately 80 GB plus 175 MB"
             },
             "start_date": {
                 "month": "4",
@@ -3142,145 +3193,634 @@
             },
             "group": "event"
         },
-        [
-            {
-                "media": {
-                    "caption": "<a href=\"https://oag.ca.gov/ecrime/databreach/reports/sb24-625558\">Breach Notification</a>",
-                    "credit": "<a href=\"\"></a>",
-                    "url": "static/images/nissan-employee-leak-ShinyHunters.png"
-                },
-                "text": {
-                    "headline": "Nissan Employee Data Breach Caused by Oracle PeopleSoft Zero-Day Vulnerability",
-                    "text": "Between May 27 and June 9, 2026, Nissan experienced a large-scale employee data breach. The threat actor ShinyHunters exploited the Oracle PeopleSoft PeopleTools zero-day vulnerability (CVE-2026-35273) to remotely compromise the company's Human Resources (HR) management system. According to ShinyHunters, the group successfully breached more than 300 PeopleSoft instances across over 100 organizations, with Nissan identified as one of its primary targets. The compromised data included employee contact information, bank account details, Social Security Numbers (SSNs) / Social Insurance Numbers (SINs) / national identification numbers, payroll and tax information, as well as dependent and beneficiary information. Current and former employees in the United States, Canada, Mexico, and Brazil were affected. Following the incident, Nissan issued a data breach notification signed by Leon Martinez, Vice President & Chief Human Resources Officer (VP & Chief Human Resources Officer). The company implemented emergency response measures, including restricting payroll modification operations to the internal corporate network and providing affected individuals with credit monitoring and identity protection services."
-                },
-                "start_date": {
-                    "month": "6",
-                    "day": "25",
-                    "year": "2026"
-                },
-                "group": "event"
+        {
+            "media": {
+                "caption": "<a href=\"https://github.com/wheregoes/byd-dolphin-hacking\">byd-dolphin-hacking</a>",
+                "credit": "<a href=\"\"></a>",
+                "url": "static/images/BYD-DOLPHIN-VULN-763dfed77b7d8679363dd67d8a7493e77701dc39.png"
             },
-            {
-                "media": {
-                    "caption": "<a href=\"http://z3wqggtxft7id3ibr7srivv5gjof5fwg76slewnzwwakjuf3nlhukdid.onion\">DragonForce</a>",
-                    "credit": "<a href=\"\"></a>",
-                    "url": "static/images/Monenta-DraginForce-Ransom.png"
-                },
-                "text": {
-                    "headline": "Momenta Suffers DragonForce Ransomware Attack and Large-Scale Data Breach",
-                    "text": "In early July 2026, autonomous driving company Momenta was hit by a cyberattack shortly before its planned Hong Kong IPO. The attack disrupted the company's R&D systems, resulted in partial data loss, forced the suspension of autonomous driving road testing, and temporarily rendered internal office and collaboration platforms, including employee computers and Feishu, unavailable. According to reports, production systems were also affected. On July 3, the incident was exposed through Maimai and WeChat public accounts, where individuals claiming to be employees stated that some systems had been restored but had not yet fully recovered.<br/><br/>On July 14, 2026, the DragonForce ransomware group publicly claimed responsibility for the attack through its Tor-based leak site, alleging that it had exfiltrated approximately 379.18 GB of data and encrypted both servers and employee workstations. The attackers claimed the stolen data included complete source code repositories, financial documents, system configuration files, and employee databases. They also alleged that Momenta failed to disclose the cybersecurity incident to regulators and investors."
-                },
-                "start_date": {
-                    "month": "7",
-                    "day": "3",
-                    "year": "2026"
-                },
-                "group": "event"
+            "text": {
+                "headline": "Researchers Publish Reverse-Engineering Study of BYD Dolphin DiLink 3.0 Head Unit, Identifying Multiple Security Issues",
+                "text": "In May 2026, security researcher wheregoes published a reverse-engineering study on GitHub covering the DiLink 3.0 infotainment system in the 2025/2026 BYD Dolphin. The target platform was Android 10 running on Qualcomm QCM6125, with firmware version 13.1.32.2507250.1. The study found that the bootloader is unlocked by default (ro.boot.flash.locked=0) and Verified Boot is marked Orange. The CarPlay service process, carplayserv, runs with root privileges and listens on TCP port 7000. The research also identified a client-side permission-bypass issue in BydPermissionContext, missing Binder-call permission checks in upgrade_server, COTA authentication using an HMAC-SHA256 key transformed through character shifting, and a lack of CRC checks and HMAC message authentication in SPI communications between the head unit and the MCU.<br/><br/>The researcher further reverse-engineered internal head-unit services, the OTA update mechanism, cloud-control paths, and CAN-bus interfaces. Tests through the head-unit interfaces demonstrated CAN data reading and writing, vehicle air-conditioning control, instrument-cluster data access, and AVAS sound control. The study also analyzed the CarPlay/AirPlay service running as root, associated its use of an older AirPlay SDK with public vulnerabilities including CVE-2025-24132, and tested related interfaces. In July 2026, the researcher updated the repository with further analysis of the MCU cloud-control communication path, body-light control, and kernel and Binder-service attack surfaces. Code, firmware-analysis materials, test scripts, and technical documentation continued to be published on GitHub."
             },
-            {
-                "media": {
-                    "caption": "<a href=\"http://krybitqsdzwmhnitvwuhvsntfgf2wrhxveyxroxpc44c6gkft2cqldyd.onion/blog/43109641a8e48eacf077ae756b301acf81e33689c26a6170abf6e17983895bf4/\">LEAKS-ford.mx</a>",
-                    "credit": "<a href=\"\"></a>",
-                    "url": "static/images/LEAKS-ford.mx.png"
-                },
-                "text": {
-                    "headline": "Ford Mexico Targeted by Ransomware Group LEAKS, Allegedly Stealing 300 GB of Data",
-                    "text": "On July 4, 2026, the ransomware group LEAKS published a ransom announcement targeting Ford Motor Company's Mexico operations on its dark web leak site, claiming to have stolen approximately 300 GB of internal data and releasing a detailed intelligence dossier containing information about the company's operations, organizational structure, and other corporate details.<br/><br/>The leaked data reportedly involves multiple key business and manufacturing facilities operated by Ford in Mexico, including the Santa Fe headquarters; the Hermosillo Assembly and Stamping Plant, which produces the Bronco Sport and Maverick; the Cuautitlán Assembly Plant, which produces the Mustang Mach-E; three engine plants in Chihuahua associated with the Duratec, Power Stroke, and Dragon engine families; and the Irapuato plant.<br/><br/>The publicly disclosed information also includes details about company executives and their contact information, employee headcount, and other organizational information. The disclosure indicates that Ford employs approximately 14,600 people in Mexico and includes financial information such as approximately USD 1.5 billion in revenue generated in the Mexican market.<br/><br/>The leaked data has reportedly been fully published and is publicly available for download."
-                },
-                "start_date": {
-                    "month": "7",
-                    "day": "4",
-                    "year": "2026"
-                },
-                "group": "event"
+            "start_date": {
+                "month": "5",
+                "day": "7",
+                "year": "2026"
             },
-            {
-                "media": {
-                    "caption": "<a href=\"\"></a>",
-                    "credit": "<a href=\"\"></a>",
-                    "url": "static/images/AITO-location-privacy-weakness.png"
-                },
-                "text": {
-                    "headline": "AITO M8 Location Permission Flaw Leads to Privacy Exposure",
-                    "text": "On July 8, 2026, an AITO M8 owner in Shanghai reported a privacy-related security flaw involving the vehicle's permission management. According to the owner, after disabling the 'Location Access' permission for an authorized secondary account in the AITO App, the secondary account was still able to obtain vehicle location information through the 'Parking Assistant' feature, including the vehicle's real-time location, driving routes, parking location, and automatically saved parking position. As a result, the location permission control became effectively meaningless. In addition, while the complaint was being handled at a service center, staff members directly mentioned the owner's wife in the customer service group chat, further raising concerns over the exposure of personal information.<br/><br/>On July 10, 2026, after internal chat records related to the incident were leaked, Richard Yu, Executive Director of Huawei and Chairman of the Consumer Business Group, instructed the team to immediately fix the issue. He rejected the original plan to address the problem through an App update scheduled for September, emphasizing that 'even without eating, drinking, or sleeping, the issue must be resolved immediately.' Huawei subsequently launched a dedicated investigation, requiring its Privacy and Security Office to conduct a comprehensive cybersecurity and privacy review of vehicles within the Harmony Intelligent Mobility Alliance (HIMA) ecosystem, with a focus on permission management, data access controls, and privacy protection mechanisms.<br/><br/>The incident exposed deficiencies in access control and permission isolation within the shared account architecture of smart vehicles. Although the primary account had revoked the secondary account's location permission, certain business functions were still able to indirectly access vehicle location data, resulting in a permission bypass and privacy leakage risk."
-                },
-                "start_date": {
-                    "month": "7",
-                    "day": "8",
-                    "year": "2026"
-                },
-                "group": "event"
+            "group": "vulnerability"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://oag.ca.gov/ecrime/databreach/reports/sb24-625558\">Breach Notification</a>",
+                "credit": "<a href=\"\"></a>",
+                "url": "static/images/nissan-employee-leak-ShinyHunters.png"
             },
-            [
-                {
-                    "media": {
-                        "caption": "<a href=\"https://www.nihon-kotsu-taxi.jp/news/260713/\">弊社システムへの不正アクセスによるシステム停止に関するお詫びとご報告</a>",
-                        "credit": "<a href=\"https://www.nihon-kotsu-taxi.jp/news/260713-2/\">システム障害に伴う入力フォームの一時停止について</a>",
-                        "url": "static/images/nihon-taxi-ransom-news.png"
-                    },
-                    "text": {
-                        "headline": "Japan's Largest Taxi Operator Nihon Kotsu Disrupted by Cyberattack",
-                        "text": "On July 11, 2026, Nihon Kotsu, Japan's largest taxi operator, detected unauthorized external access to its internal systems and confirmed a malware infection. After detecting the intrusion, Nihon Kotsu immediately implemented emergency isolation measures and disconnected the affected systems to prevent further damage. The attack disrupted multiple core services, including online taxi ordering and reservation management systems, telephone-based taxi dispatch services, and some internal systems. Passengers were advised to use the GO Taxi App or take taxis from nearby taxi stands. On July 13, the company also announced that its maternity transportation service for pregnant women was suspended in Tokyo's 23 wards, Musashino, Mitaka, Tachikawa, Yokohama, Saitama, and other areas.<br/><br/>Nihon Kotsu said it had engaged external cybersecurity experts to assist with the investigation and system recovery, while also investigating whether any data had been leaked. On July 15, the ransomware group AiLock claimed responsibility for the attack and threatened to release the stolen data."
-                    },
-                    "start_date": {
-                        "month": "7",
-                        "day": "11",
-                        "year": "2026"
-                    },
-                    "group": "event"
-                },
-                {
-                    "media": {
-                        "caption": "<a href=\"http://pnzruro7syvwvefx5mpo2fhzi4jftgquynsqf3vy5x3no57yp2iz4nyd.onion/\">Panzer-Alpine-EU</a>",
-                        "credit": "<a href=\"\"></a>",
-                        "url": "static/images/Panzer-Alpine-EU.png"
-                    },
-                    "text": {
-                        "headline": "Alpine Electronics Europe Targeted by Panzer Ransomware, 150 GB of Data Allegedly Stolen",
-                        "text": "On August 15, 2026, the ransomware group Panzer published a victim listing for Alpine Electronics Europe on its dark web leak site, claiming to have stolen approximately 150 GB of corporate data, with a ransom payment deadline of September 4, 2026. The group has disclosed information about Alpine Electronics Europe, the alleged volume of leaked data, and the date of the data breach, and has also provided samples of the leaked data for download.<br/><br/>Alpine Electronics Europe is the European subsidiary of Alpine Electronics, Inc. of Japan. It is primarily responsible for distributing automotive electronics and audio products in the European market, providing audio products and technical support to automakers and consumers across multiple European countries."
-                    },
-                    "start_date": {
-                        "month": "8",
-                        "day": "15",
-                        "year": "2026"
-                    },
-                    "group": "event"
-                },
-                {
-                    "media": {
-                        "caption": "<a href=\"http://2kieaq6jnwgrru62wwtxaafg35q6rzweg7y2xjfnbhvq5wd4eojqv6yd.onion/company/bmw/\">xpl0itrs - BMW Group</a>",
-                        "credit": "<a href=\"\"></a>",
-                        "url": "static/images/xpl0itrs_BMW_2.png"
-                    },
-                    "text": {
-                        "headline": "BMW Group Targeted by xpl0itrs, 800 PII Documents Allegedly Leaked Through an IDOR Vulnerability",
-                        "text": "On August 22, 2026, the ransomware group xpl0itrs listed BMW Group as a victim on its dark web leak site. The group claimed that it had exploited an insecure direct object reference (IDOR) vulnerability to steal and publicly disclose 800 documents containing personally identifiable information (PII).<br/><br/>In addition, the group is offering a larger dataset for sale for USD 1,000. The dataset allegedly includes:<br/>· Employee and customer data: PII records involving tens of thousands of employees and customers worldwide, including full names, home addresses, vehicle information, and vehicle identification numbers (VINs).<br/>· Corporate IT and architecture information: Kubernetes cluster details, system configurations, API data, and complete architecture diagrams of BMW subsidiaries.<br/>· Supply chain and related data: Data associated with 36 other automakers, including Mazda, Toyota, Audi, and Ford.<br/>· Business data: PII from hundreds of other brands, gas station operational data, order details, VIN query records, and device and certificate assets obtained from BMW's download management platform."
-                    },
-                    "start_date": {
-                        "month": "8",
-                        "day": "17",
-                        "year": "2026"
-                    },
-                    "group": "event"
-                },
-                {
-                    "media": {
-                        "caption": "<a href=\"https://securelist.com/android-head-unit-malware/121106/\">The invisible passenger in your car</a>",
-                        "credit": "<a href=\"http://www.cardoor.cn/xolio/index.html\">DoFun</a>",
-                        "url": "static/images/DoFun-Malware.png"
-                    },
-                    "text": {
-                        "headline": "Kaspersky Discovers First Android Malware Campaign Targeting In-Vehicle Infotainment Systems: DoFun Head Units Infected by MoYu Group Malware",
-                        "text": "In June 2026, Kaspersky security researcher Dmitry Kalinin discovered a new type of Android malware targeting in-vehicle infotainment systems (Head Units) while monitoring Android threats. The malware was distributed by exploiting the built-in update mechanism in DoFun-branded head unit firmware. Kaspersky described this as the first documented Android malware infection specifically targeting automotive head units, with an attack chain designed specifically for the vehicle environment. Kaspersky identified strong links between the campaign and MoYu Group, which is believed to be associated with the BADBOX botnet platform.<br/><br/>The malware uses a multi-stage downloader architecture, with the ultimate objectives including ad fraud and the construction of a proxy botnet. The attack initially abuses TWCore, a legitimate system application embedded in the head unit. The application was originally designed for data collection, analysis, and head unit software updates, but attackers used the MQTT broker at cardoor.cn to send malicious commands, causing the head unit to download and install malicious APKs.<br/><br/>The infection chain consists primarily of three stages:<br/>· Stage 1: JarService Dropper: Responsible for delivering the initial payload and hiding subsequent malicious code using XOR encryption.<br/>· Stage 2: Loader: After execution, it reports device information to a C2 server and downloads the third-stage payload.<br/>· Stage 3: Clicker and Reverse Proxy Loader<br/>Ultimately, the malware performs ad-click fraud and proxy traffic forwarding, turning infected head units into nodes in an advertising fraud network and proxy botnet.<br/><br/>DoFun has been notified of the security issues by Kaspersky and has stated that the relevant security issues have been fixed."
-                    },
-                    "start_date": {
-                        "month": "8",
-                        "day": "21",
-                        "year": "2026"
-                    },
-                    "group": "event"
-                }
-            ]
-        ]
+            "text": {
+                "headline": "Nissan Employee Data Breach Linked to Oracle PeopleSoft Zero-Day Vulnerability",
+                "text": "Between May 27 and June 9, 2026, Nissan experienced a large-scale employee data breach. The ShinyHunters group reportedly exploited Oracle PeopleSoft PeopleTools zero-day vulnerability CVE-2026-35273 to remotely compromise Nissan's human-resources management system. ShinyHunters claimed to have compromised more than 300 PeopleSoft instances across over 100 organizations, with Nissan among its key targets. The exposed data reportedly included employee contact details, bank-account information, Social Security numbers (SSNs), Social Insurance Numbers (SINs), national identification numbers, compensation and tax information, and sensitive information about family members and beneficiaries. Affected individuals included current and former employees in the United States, Canada, Mexico, and Brazil. Following the incident, Nissan issued a data-breach notification signed by Leon Martinez, Vice President and Chief Human Resources Officer. The company implemented response measures, including restricting payroll-information changes to its internal network and offering affected individuals credit monitoring and identity-protection services."
+            },
+            "start_date": {
+                "month": "6",
+                "day": "25",
+                "year": "2026"
+            },
+            "group": "event"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://tracexlabs.com/reports/bms-security-advisory-immediate-mitigation-for-ev-vehicles.pdf\">TraceX Labs ADV-2026-EV-004</a>",
+                "credit": "<a href=\"\"></a>",
+                "url": "https://youtu.be/4azBE9HFSXA"
+            },
+            "text": {
+                "headline": "Unauthorized Bluetooth Access to Indian Electric-Three-Wheeler BMS Could Interrupt Vehicles in Motion",
+                "text": "On July 2, 2026, TraceX Labs published security advisory ADV-2026-EV-004, disclosing unauthorized Bluetooth access issues in certain low-cost electric-vehicle battery management systems (BMS), including smart BMS modules from manufacturers such as JBD (Jiabaida). Some devices lack authentication, retain default credentials, or fail to enforce access controls on Bluetooth interfaces. An attacker within Bluetooth range could use battery-diagnostic applications such as BAT-BMS or LOSSIGY to connect to compatible BMS devices and access battery charging and discharging controls. Disabling battery discharge can stop the battery from supplying power to the vehicle's motor, potentially causing a vehicle to lose propulsion while in motion.<br/><br/>Around the same time, videos circulated on Indian social media showing the use of applications such as BAT-BMS to control electric three-wheeler batteries, including incidents in which vehicles stopped while being driven. TraceX Labs estimated that approximately 2.5 million to 3.5 million electric three-wheelers in India could be exposed to the risk. On July 21, 2026, India's Ministry of Heavy Industries confirmed in an official announcement that it had received reports of electric three-wheelers being disabled while in motion through publicly available BMS applications. The ministry noted that some low-cost BMS products use default or no credentials, allowing unauthorized users to connect, modify battery settings, or disable discharge. On July 22, India's Ministry of Electronics and Information Technology further disclosed that the government had asked app stores on July 3 to remove the relevant applications when used without authorization."
+            },
+            "start_date": {
+                "month": "7",
+                "day": "2",
+                "year": "2026"
+            },
+            "group": "vulnerability"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"http://z3wqggtxft7id3ibr7srivv5gjof5fwg76slewnzwwakjuf3nlhukdid.onion\">DragonForce-Momenta</a>",
+                "credit": "<a href=\"\"></a>",
+                "url": "static/images/Monenta-DraginForce-Ransom.png"
+            },
+            "text": {
+                "headline": "Momenta Suffers DragonForce Ransomware Attack and Large-Scale Data Leak",
+                "text": "In early July 2026, autonomous-driving company Momenta was hit by a cyberattack shortly before its planned IPO in Hong Kong. The incident reportedly disrupted R&D systems, caused some data loss, and forced the suspension of certain autonomous-driving road tests. Computers and internal office and collaboration systems, including Feishu, were temporarily unavailable. Some reports also indicated an impact on production systems. The incident became public on July 3 through Maimai and WeChat public accounts. A person claiming to be an employee said that some systems had been restored but that recovery was not yet complete.<br/><br/>On July 14, 2026, the DragonForce ransomware group claimed responsibility on its Tor leak site. It said it had stolen approximately 379.18 GB of data and encrypted servers and employee workstations. The attackers claimed to have obtained core assets including all source code, financial documents, system configuration files, and an employee database, and accused Momenta of failing to disclose the incident to regulators and investors."
+            },
+            "start_date": {
+                "month": "7",
+                "day": "3",
+                "year": "2026"
+            },
+            "group": "event"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"http://krybitqsdzwmhnitvwuhvsntfgf2wrhxveyxroxpc44c6gkft2cqldyd.onion/blog/43109641a8e48eacf077ae756b301acf81e33689c26a6170abf6e17983895bf4/\">LEAKS-ford.mx</a>",
+                "credit": "<a href=\"\"></a>",
+                "url": "static/images/LEAKS-ford.mx.png"
+            },
+            "text": {
+                "headline": "Ford Mexico Targeted by Ransomware Group, Which Claims to Have Stolen 300 GB of Data",
+                "text": "On July 4, 2026, the ransomware group LEAKS posted an extortion notice targeting Ford Motor Company's Mexico operations on its dark-web leak platform. The group claimed to have stolen approximately 300 GB of internal data and published a detailed intelligence dossier containing information about the company's operations and organizational structure.<br/><br/>The alleged leaked data covered multiple important Ford business and manufacturing facilities in Mexico, including its Santa Fe headquarters; the Hermosillo assembly and stamping plant, which produces the Bronco Sport and Maverick; the Cuautitlán assembly plant, which produces the Mustang Mach-E; three Chihuahua engine plants associated with the Duratec, Power Stroke, and Dragon engine families; and the Irapuato plant.<br/><br/>The public information also included details about company executives and contact information, workforce size, and financial data. It stated that Ford had approximately 14,600 employees in Mexico and included revenue figures of approximately US$1.5 billion for the Mexican business.<br/><br/>The dataset has reportedly been made publicly available for unrestricted download.<br/><br/><br/><br/>"
+            },
+            "start_date": {
+                "month": "7",
+                "day": "4",
+                "year": "2026"
+            },
+            "group": "event"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"\"></a>",
+                "credit": "<a href=\"\"></a>",
+                "url": "static/images/AITO-location-privacy-weakness.png"
+            },
+            "text": {
+                "headline": "AITO M8 Location-Permission Control Flaw Exposes Vehicle Location Data",
+                "text": "On July 8, 2026, an AITO M8 owner in Shanghai reported a security flaw in the vehicle's privacy permissions to the media. The owner said that after disabling the “Access Location Information” permission for an authorized secondary account in the AITO App, the secondary account could still obtain vehicle location information through the “Parking Valet Assistance” feature. The information included the vehicle's real-time location, travel history, parking locations, and automatically saved parking-space details, rendering the location permission ineffective. During the dealership's handling of the complaint, staff also directly mentioned the owner's wife in a customer-service group, triggering further concerns about exposure of personal information.<br/><br/>On July 10, 2026, after internal chat records became public, Huawei Executive Director and Chairman of the Terminal BG Richard Yu called for the issue to be fixed immediately. He rejected a plan to address it through an app update in September and demanded an immediate resolution. Huawei also launched a special review, asking its Privacy and Security Office to conduct a comprehensive cybersecurity and privacy-risk assessment of vehicles in the Harmony Intelligent Mobility Alliance (HIMA) ecosystem, focusing on permission management, data-access controls, and related privacy safeguards.<br/><br/>The incident exposed weaknesses in access-control and permission-isolation design in shared-account systems for connected vehicles. Although the primary account had revoked the secondary account's location permission, a related business function could still indirectly retrieve vehicle-location data, creating a permission-bypass and privacy-leakage risk."
+            },
+            "start_date": {
+                "month": "7",
+                "day": "8",
+                "year": "2026"
+            },
+            "group": "event"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://www.nihon-kotsu-taxi.jp/news/260713/\">弊社システムへの不正アクセスによるシステム停止に関するお詫びとご報告</a>",
+                "credit": "<a href=\"https://www.nihon-kotsu-taxi.jp/news/260713-2/\">システム障害に伴う入力フォームの一時停止について</a>",
+                "url": "static/images/nihon-taxi-ransom-news.png"
+            },
+            "text": {
+                "headline": "Cyberattack Disrupts Nihon Kotsu, Japan's Largest Taxi Operator",
+                "text": "On July 11, 2026, Nihon Kotsu, Japan's largest taxi operator, detected unauthorized external access to its internal systems and confirmed a malware infection. After detecting the intrusion, the company immediately isolated affected systems to prevent further damage. The attack disrupted several core services, including online booking and reservation management, telephone-based taxi dispatch, and some internal systems. Passengers were advised to use the GO taxi app or board taxis at nearby stands. On July 13, the company also announced the suspension of its maternity transport service in Tokyo's 23 wards, Musashino, Mitaka, Tachikawa, Yokohama, and Saitama.<br/><br/>Nihon Kotsu said it had engaged external cybersecurity specialists to assist with the investigation and system recovery, and was investigating whether data had been leaked. On July 15, the ransomware group AiLock claimed responsibility for the attack and threatened to publish stolen data."
+            },
+            "start_date": {
+                "month": "7",
+                "day": "11",
+                "year": "2026"
+            },
+            "group": "event"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"http://z3wqggtxft7id3ibr7srivv5gjof5fwg76slewnzwwakjuf3nlhukdid.onion/blog\">DragonForce - Intron Technology</a>",
+                "credit": "<a href=\"\"></a>",
+                "url": "static/images/DragonForce-Intron-2026.png"
+            },
+            "text": {
+                "headline": "Intron Technology Targeted by DragonForce, Which Claims to Have Stolen 540.31 GB",
+                "text": "On July 14, 2026, the ransomware group DragonForce listed Intron Technology Holdings Limited on its Tor dark-web leak site, claiming to have stolen approximately 540.31 GB of data and publishing company information such as its registered address and official website. Intron Technology is an automotive electronics solutions provider whose business includes new-energy vehicles, body control, automotive safety systems, and powertrains. It supplies electronic components and related technical solutions to automakers."
+            },
+            "start_date": {
+                "month": "7",
+                "day": "14",
+                "year": "2026"
+            },
+            "group": "event"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://www.wired.com/story/a-device-hidden-in-cars-across-the-us-leaves-them-vulnerable-to-hacking-and-paralysis-patch-it-now/\">A Device Hidden in Cars Across the US Leaves Them Vulnerable to Hacking</a>",
+                "credit": "<a href=\"\"></a>",
+                "url": "static/images/KARR-KEY-VLUN.png"
+            },
+            "text": {
+                "headline": "UCSD Researchers Find KARR Aftermarket Anti-Theft Vulnerability; One Bluetooth Key Shared Across an Estimated 2 Million Vehicles",
+                "text": "On July 21, 2026, a research team at the University of California, San Diego (UCSD) published security findings on the KARR Security System, an aftermarket vehicle anti-theft product supplied by Acrisure Protection Group. Dealers typically install the system beneath a vehicle's dashboard, where it communicates with a mobile app over Bluetooth. The researchers found that KARR-SWDS devices use a shared Bluetooth authentication key. After reverse-engineering the companion app to recover the key, they built their own application and sent control commands to vehicles equipped with the system from within Bluetooth range. The commands could unlock or lock doors, disable the alarm, activate the horn and lights, and disable ignition when the engine was not running. By analyzing Bluetooth-device scan data and device serial numbers, the team estimated that at least approximately 2.2 million vehicles had vulnerable KARR devices installed, primarily vehicles sold by dealers in Southern California since 2017.<br/><br/>The study also found that even when owners had not purchased or activated KARR's paid services, the device could remain installed and operational after the vehicle was sold, continuing to broadcast Bluetooth signals and accept control commands. The researchers further found that public Bluetooth-scanning databases could retain signal and location histories for these devices, potentially enabling vehicle activity tracking. The team disclosed the vulnerability to the vendor on January 21, 2025. Acrisure released a firmware update on July 20, 2026, which owners must install manually through the KARR mobile app. The study also examined other aftermarket Bluetooth vehicle-control systems, including CarLink and Rockledge, but the estimate of approximately 2.2 million affected vehicles primarily refers to KARR-SWDS devices."
+            },
+            "start_date": {
+                "month": "7",
+                "day": "21",
+                "year": "2026"
+            },
+            "group": "vulnerability"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://eaton-works.com/2026/07/27/my-eicher-hack\">My Eicher Hack - Eaton Works</a>",
+                "credit": "<a href=\"https://www.eichertrucksandbuses.com/support-solutions/my-eicher\">My Eicher</a>",
+                "url": "static/images/My Eicher.avif"
+            },
+            "text": {
+                "headline": "Unauthenticated My Eicher Fleet-Platform APIs Expose Data on Approximately 748,000 Customers and 676,000 Vehicles",
+                "text": "On July 27, 2026, security researcher Eaton Zveare publicly disclosed multiple API security vulnerabilities in My Eicher, an Indian commercial-fleet management platform. The platform is operated by VE Commercial Vehicles (VECV), a joint venture between Volvo Group and Eicher Motors, and provides commercial-vehicle customers in India with GPS tracking, fleet management, real-time dashboard data, and geofencing. While examining API endpoints in the platform's front-end JavaScript, the researcher tried accessing a parent path of the user API and unexpectedly found a set of unauthenticated internal and administrative endpoints. These endpoints exposed large volumes of account and vehicle information, including approximately 748,000 customer records, 174,000 user records, 186,000 personnel records, data on 676,000 vehicles, and approximately 76,000 user-uploaded files and images. Some files contained sensitive documents such as Aadhaar identity cards and driver's licenses. The researcher also found an endpoint that returned approximately 2.5 million OTP records dating back to 2021, as well as an endpoint for querying specific OTPs by phone number.<br/><br/>The researcher further validated account-takeover paths. An attacker could select a target phone number from the user list, trigger an OTP message, and retrieve the corresponding OTP through an unauthenticated API to log in and gain management access to the target account and its fleet. This method sends an OTP to the target's phone and may alert the user. A second path involved using a password-update API to change an account password and then logging in with the new password; the researcher said it was unclear whether this action would notify the user. After taking over an account, an attacker could access fleet vehicle locations, live tracking of individual vehicles, driver dashboard data, and other fleet-management functions. The researcher reported the issues to VECV on November 3, 2025, and found on November 20 that the internal APIs were no longer accessible and the main vulnerabilities had been fixed. After the public disclosure on July 27, 2026, the researcher added on July 28 that other security issues handled in cooperation with VECV had also been fixed and that the My Eicher platform was protected, with no ongoing threat to customers or vehicles."
+            },
+            "start_date": {
+                "month": "7",
+                "day": "27",
+                "year": "2026"
+            },
+            "group": "vulnerability"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://nmfta.org/news/nmfta-research-finds-bendix-ec80-safety-recalls-also-address-critical-cybersecurity-vulnerabilities\">NMFTA Research Finds Bendix EC80 Safety Recalls Also Address Critical Cybersecurity Vulnerabilities</a>",
+                "credit": "<a href=\"https://blackhat.com/us-26/briefings/schedule/?#tractor-ecu-re-when-a-noise-triggered-recall-is-secretly-a-security-patch-52431\">Tractor ECU RE: When a Noise Triggered Recall is Also a Security Patch</a>",
+                "url": "https://youtu.be/9_RTwdYla6M"
+            },
+            "text": {
+                "headline": "NMFTA Reverse-Engineers Bendix EC80 Recall Firmware and Identifies Previously Undisclosed Security Fixes",
+                "text": "On August 6, 2026, Ben Gardiner, a senior cybersecurity research engineer at the National Motor Freight Traffic Association (NMFTA), presented reverse-engineering research on Bendix EC80 brake-controller firmware at Black Hat USA 2026. The work examined a safety recall affecting EC80 controllers in three North American Class 8 truck manufacturers in 2024, comparing firmware versions before and after the recall. The team reverse-engineered the Windows firmware-update utility ID9363, extracted S12X microcontroller firmware from EC80 controllers used by three OEMs, and performed binary-difference analysis with tools including IDA Pro, BinDiff, and QBinDiff. The analysis found that the recall update not only changed noise-handling logic for J2497 power-line communication (PLC4TRUCKS), but also removed most of the code that processed J1587 messages received over J2497.<br/><br/>The removed code contained several security flaws, including a stack-based buffer overflow in the PID 0xC2 handler, memory corruption caused by missing bounds checks in the PID 0xED handler, and a hard-coded password in the PID 0xC7 handler. An attacker could use these flaws to cause ECU denial of service. The PID 0xC2 memory-corruption issue was also demonstrated to enable remote code execution on a test bench, while PID 0xC7 could be used to bypass authentication and disable traction control. The team also found a potential out-of-bounds write in SCI2 UART edge-interrupt handling code. In vehicle tests, specially crafted J2497 messages caused EC80 malfunctions, including ABS anomalies, loss of dynamic steering assistance, speedometer failure, and loss of automatic shifting. J2497 carries PLC signals over the 12-volt auxiliary power line between a vehicle and its trailer. An attacker could reach this communication path through wireless signal injection (CVE-2022-26131) or a compromised trailer telematics device. The six recalls involved were 24V780000, 24V818000, 24V915000, 25E073000, 25E077000, and 25E078000, initially estimated to affect approximately 450,000 trucks and related equipment. The researchers noted that the recall firmware effectively fixed these vulnerabilities by removing J1587 message-parsing paths other than those required for LAMP/ABS event handling. The issues disclosed in the research had therefore been fixed through firmware updates; they were not unpatched zero-days."
+            },
+            "start_date": {
+                "month": "8",
+                "day": "6",
+                "year": "2026"
+            },
+            "group": "vulnerability"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://www.usenix.org/conference/usenixsecurity26/presentation/liu-yangyang\">Cloud-Native Carjacking - USENIX Security 2026</a>",
+                "credit": "<a href=\"\"></a>",
+                "url": "static/images/Cloud-Native Carjacking.png"
+            },
+            "text": {
+                "headline": "PolyU and Partner Researchers Show Cross-Vehicle Unlocking and Sentry-Video Access Caused by Connected-Car Authorization Flaws",
+                "text": "On August 13, 2026, researchers from The Hong Kong Polytechnic University, Geely Automotive Research Institute, and Geely University presented the paper “Cloud-Native Carjacking: Fleet-wide Compromise via Telematics Authorization Failures” at the 35th USENIX Security Symposium. The paper disclosed cross-vehicle authorization flaws in the connected-vehicle cloud platforms of multiple automakers. The team tested five production vehicles from three major OEMs. First, they recovered authentication material from the telematics and communication antenna module (TCAM) process memory of a researcher-controlled seed vehicle, including mTLS client certificates and private keys, MQTT usernames and passwords, OAuth/SAS tokens, and TLS session material. They then used the recovered credentials to establish legitimate authenticated vehicle-to-cloud sessions and modified vehicle identifiers such as VINs in MQTT topics, HTTPS resource identifiers, and SMS control messages to test whether the cloud correctly enforced authorization between the requester and the target vehicle.<br/><br/>The researchers found that multiple platforms failed to strictly bind authenticated identities to target resources. In the MQTT channel, inconsistent topic access controls enabled cross-vehicle subscriptions and control; the researchers verified remote unlocking of other test vehicles. In the HTTPS channel, changing vehicle identifiers enabled access to Sentry Mode surveillance videos belonging to other vehicles because the backend did not correctly verify ownership of video objects against the requesting account. In the SMS fallback channel, some vehicles did not adequately verify the sender's identity or bind commands to the target vehicle; researchers used forged SMS control messages to verify cross-vehicle unlocking. During a one-hour passive MQTT observation constrained by research ethics, a single authenticated session received telemetry involving 574 distinct VINs. During disclosure, OEM-A told the research team that the same backend logic flaw affected 12 models and approximately 1.44 million vehicles in service. The researchers emphasized that the root cause was not a break of TLS or mTLS encryption, but the cloud backend's failure to enforce strict vehicle-level authorization for each MQTT topic, HTTPS data object, and control command. The manufacturers subsequently deployed MQTT topic ACLs, HTTPS object-access controls, and short-lived pre-signed URLs, and strengthened SMS sender authentication, message freshness checks, and anti-replay protections."
+            },
+            "start_date": {
+                "month": "8",
+                "day": "12",
+                "year": "2026"
+            },
+            "group": "vulnerability"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"http://pnzruro7syvwvefx5mpo2fhzi4jftgquynsqf3vy5x3no57yp2iz4nyd.onion/\">Panzer-Alpine-EU</a>",
+                "credit": "<a href=\"\"></a>",
+                "url": "static/images/Panzer-Alpine-EU.png"
+            },
+            "text": {
+                "headline": "Alpine Electronics Europe Targeted by Panzer Ransomware; 150 GB of Data Allegedly Exposed",
+                "text": "On August 15, 2026, the ransomware group Panzer posted a victim listing for Alpine Electronics Europe on its dark-web leak site. The group claimed to have stolen approximately 150 GB of corporate data and set September 4, 2026, as the ransom deadline. The listing disclosed company information, the claimed volume of leaked data, and the alleged leak date, and provided samples for download.<br/><br/>Alpine Electronics Europe is the European branch of Japan's Alpine Electronics, Inc. It primarily distributes automotive electronics and audio products in European markets and provides audio products and technical support to automakers and consumers in multiple European countries."
+            },
+            "start_date": {
+                "month": "8",
+                "day": "15",
+                "year": "2026"
+            },
+            "group": "event"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"http://2kieaq6jnwgrru62wwtxaafg35q6rzweg7y2xjfnbhvq5wd4eojqv6yd.onion/company/bmw/\">xpl0itrs - BMW Group</a>",
+                "credit": "<a href=\"\"></a>",
+                "url": "static/images/xpl0itrs_BMW_2.png"
+            },
+            "text": {
+                "headline": "BMW Group Targeted by xpl0itrs; IDOR Vulnerability Allegedly Exposes 800 Documents Containing PII",
+                "text": "On August 22, 2026, the ransomware group xpl0itrs listed BMW Group as a victim on its dark-web leak site. The group claimed to have exploited an insecure direct object reference (IDOR) vulnerability to steal and publish 800 documents containing personally identifiable information (PII).<br/><br/>The group was also offering a larger dataset for US$1,000. It reportedly included:<br/>· Employee and customer data: PII records relating to tens of thousands of employees and customers worldwide, including full names, home addresses, vehicle information, and vehicle identification numbers (VINs).<br/>· Corporate IT and architecture information: Kubernetes cluster details, system configurations, API data, and a complete architectural map of BMW subsidiaries.<br/>· Supply-chain and associated data: information relating to 36 other automakers, including Mazda, Toyota, Audi, and Ford.<br/>· Business data: PII associated with hundreds of other brands, gas-station operating data, order details, VIN lookup records, and device and certificate assets obtained from BMW's download-management platform."
+            },
+            "start_date": {
+                "month": "8",
+                "day": "17",
+                "year": "2026"
+            },
+            "group": "event"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://securelist.com/android-head-unit-malware/121106/\">The invisible passenger in your car</a>",
+                "credit": "<a href=\"http://www.cardoor.cn/xolio/index.html\">DoFun</a>",
+                "url": "static/images/DoFun-Malware.png"
+            },
+            "text": {
+                "headline": "Kaspersky Identifies First Reported Android Malware Campaign Targeting In-Vehicle Head Units; DoFun Systems Infected by MoYu Group Malware",
+                "text": "In June 2026, Kaspersky researcher Dmitry Kalinin discovered a new Android malware targeting in-vehicle infotainment head units while monitoring Android threats. The malware spread by abusing the built-in update mechanism in DoFun-branded head-unit firmware. Kaspersky described this as the first documented Android malware infection specifically targeting head units, with an attack chain designed for the in-vehicle environment. Kaspersky assessed that the campaign was strongly associated with MoYu Group, which is believed to be linked to the BADBOX botnet platform.<br/><br/>The malware uses a multi-stage downloader architecture, with advertising fraud and the creation of a proxy botnet among its objectives. The attack initially abuses the legitimate system application TWCore in the head unit. The application was originally designed for data collection, analytics, and head-unit software updates. However, attackers sent malicious commands to it through the MQTT broker cardoor.cn, causing the head unit to download and install malicious APK files.<br/><br/>The infection chain consists of three main stages:<br/>· Stage 1 — JarService dropper: delivers the initial payload and uses XOR encryption to conceal subsequent malicious code.<br/>· Stage 2 — Loader: reports device information to a command-and-control (C2) server after launch and downloads the third-stage payload.<br/>· Stage 3 — Clicker and reverse-proxy loader.<br/>The final functions include fraudulent ad clicks and proxy traffic forwarding, turning infected head units into ad-fraud nodes and part of a proxy botnet.<br/><br/>DoFun has been notified by Kaspersky and said that the relevant security issues have been fixed."
+            },
+            "start_date": {
+                "month": "8",
+                "day": "21",
+                "year": "2026"
+            },
+            "group": "event"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://metacrpttdfpbm4qoxzcrqqgr6e6zafpazgxm72knmujw2mwvi34rwad.onion/0AFC:d324eb14e08c4bdf0fbd780782154c5c2fda058a933274ac8c8eed1ead56dc51/0AFC:8620d66f79897a22a6019e28fdc56504de558f2466d4719dafcafb9526503fc3\">MetaEncryptor - Astemo</a>",
+                "credit": "<a href=\"https://docs.publicnow.com/viewDoc?filename=293757%5CEXT%5C46609C34EFBE4747EC074D438BE6D21DB1B34DB0_8B2F792B10F7D1A0EFB2CCADAF6F5889ED54CB4B.PDF\"></a>",
+                "url": "static/images/Metaencrypter-Astemo-2026.png"
+            },
+            "text": {
+                "headline": "Automotive Supplier Astemo Targeted by MetaEncryptor; 18.1 TB of Data Allegedly Exposed",
+                "text": "On September 21, 2026, the ransomware group MetaEncryptor listed Astemo, Ltd. on its dark-web leak site, claiming to have obtained the company's data and threatening to publish it. The group listed the dataset size as 18.109 TB and set a 30-day deadline. After the deadline expired, MetaEncryptor published 15.23 GB of data labeled part 1, mainly containing ADAS R&D documents such as design documents, A2L files, ledgers, and release schedules.<br/><br/>On October 16, 2026, Astemo issued an official statement confirming a data-leak incident. Its investigation found that a contractor employee's system account had been compromised by a third party. The account had access to Astemo's cloud data-sharing environment, and the attacker used it to access the cloud and obtain some company data. Astemo confirmed that the exposed information included business contact details for approximately 350 people, including employees, supplier personnel, and external contractors. The information included names, email addresses, telephone numbers, and organization details.<br/><br/>Astemo is a Japanese automotive supplier formed through the integration of automotive-parts businesses associated with Hitachi and Honda. Its businesses cover electrification, vehicle systems, and motorcycles. Its products include braking, steering, powertrain, and ADAS-related systems, and it has approximately 80,000 employees worldwide."
+            },
+            "start_date": {
+                "month": "9",
+                "day": "21",
+                "year": "2026"
+            },
+            "group": "event"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://www.park24.co.jp/news/2026/09/web1.html\">Announce</a>",
+                "credit": "<a href=\"https://timescar-lawsuit.com/\">タイムズカー情報漏洩集団訴訟</a>",
+                "url": "static/images/times-car-leak.jpg"
+            },
+            "text": {
+                "headline": "Times Car Data-Breach Follow-Up: More Than 100,000 Users Consider Class-Action Lawsuit After 6.63 Million Accounts Exposed",
+                "text": "At approximately 9:07 a.m. on September 25, 2026, Times Car, a car-sharing service operated by Park24 subsidiary Times Mobility, detected unauthorized external access to its web system and issued its first incident report that day. On September 26, the company cut off the intrusion path and communications with the source of the attack. The company confirmed that approximately 6.63 million records of personal information may have been exposed, including names, addresses, email addresses, telephone numbers, and approximately 1.46 million identity-verification images, mainly driver's-license photos. It was one of the largest data breaches in Japan's car-sharing industry.<br/><br/>Around October 23, 2026, Park24 announced a remediation plan to pay approximately 3,000 yen per affected user whose identity-verification image was exposed, in cash or gift vouchers. Affected users considered the offer inadequate. On October 26, attorney Yuki Makino announced at a press conference in Tokyo plans to file a class-action damages lawsuit, seeking 50,000 yen for each user whose identity-verification image was exposed and 30,000 yen for other users. More than 100,000 people had registered on the lawsuit website, and a formal filing was expected before the end of 2026."
+            },
+            "start_date": {
+                "month": "9",
+                "day": "25",
+                "year": "2026"
+            },
+            "group": "event"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://github.com/xwtk/hmg_nemesis\">hmg_nemesis</a>",
+                "credit": "<a href=\"\"></a>",
+                "url": "static/images/HYUNDAI-NEMESIS-RESEARCH-eef765133b5e62f21a1baf7fa3c413a5db547533.png"
+            },
+            "text": {
+                "headline": "Hyundai-Kia Gen5W OTA Update Process Allows Root-Level Code Execution Before Signature Verification",
+                "text": "On September 27, 2026, developer xwtk published the NEMESIS project on GitHub for certain Hyundai, Kia, and Genesis models equipped with Android-based Gen5W (S5W_M) head units. The analysis found that during the MAP_PREPARE stage of a DSP OTA update, the Hyundai Motor Group head-unit update program (otaagentd/uagentd) extracts and executes a `troubleShooter` script from the update package before validating the RSA signature metadata. Device logs confirmed that the script runs as `uid=0(root) gid=1000(system)`. Even if the update later returns error code 684 because signature metadata is missing, system changes made by the script are not automatically rolled back.<br/><br/>NEMESIS uses this execution path to install a Root CLI, management application, and startup hooks in the head unit's `/system` partition. It provides privileged command execution, package management, ADB enablement, and LivePatch functions. The underlying execution path was tested on a Kia EV6 Gen5W head unit with a Telechips TCC803x platform and Android 4.4.2, using firmware `260507`. The project's compatibility notes require an Android-based Gen5W head unit with a system version identifier containing `S5W_M` and firmware version `250818` or later; `S5W_L` is not supported.<br/><br/>The project was later extended with an installation method using the head unit's standard USB system-update process, broadening its applicability beyond the original DSP OTA installation path."
+            },
+            "start_date": {
+                "month": "9",
+                "day": "27",
+                "year": "2026"
+            },
+            "group": "vulnerability"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://www.calcalistech.com/ctechnews/article/c3qzmnfiw\">Colmobil ransomware attack - Calcalist/CTech</a>",
+                "credit": "<a href=\"\"></a>",
+                "url": "static/images/COLMOBIL-IMPORT-RANSOM-b08d7020a0804939158fa0744b41430c9a74ed4b.jpg"
+            },
+            "text": {
+                "headline": "Israel's Largest Vehicle Importer Colmobil Hit by SETTRA Ransomware; New-Vehicle Registration Disrupted",
+                "text": "On October 14, 2026, Israel's largest vehicle importer, Colmobil, detected a cybersecurity incident and notified customers and business partners. The incident affected some of the company's operations, and service centers were temporarily able to provide only limited services. Israel's Ministry of Transport subsequently suspended Colmobil's access to the government vehicle-registration system to contain the impact. The system is an important platform for local vehicle importers to register new vehicles and verify related taxes. The disconnection disrupted Colmobil's new-vehicle registration process, forced some orders and related work to be handled manually, and delayed vehicle deliveries.<br/><br/>On October 28, Calcalist/CTech reported, citing informed sources, that the attack had been carried out by the SETTRA ransomware group. The group used double extortion, threatening to publish Colmobil customer personal information unless a ransom was paid. The amount demanded was not disclosed. Industry sources also said Colmobil had paid a ransom, but the company declined to comment. Colmobil later said it had restored full operations and that no information had been published. Reports did not disclose the attackers' initial access vector, the specific systems affected, or the volume of data exfiltrated.<br/><br/>Colmobil is a major Israeli vehicle importer and represents brands including Mercedes-Benz, Hyundai, Mitsubishi, ORA, and Jaecoo. According to the Israel Vehicle Importers Association, the company delivered 62,657 new vehicles in the first nine months of 2026, accounting for 24.5% of the local new-vehicle market."
+            },
+            "start_date": {
+                "month": "10",
+                "day": "14",
+                "year": "2026"
+            },
+            "group": "event"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"http://xjhmtitnrdrgzw4vmsghirdoo2fk35a3tzj4enlmah4pvehdspydsiyd.onion/blog\">DragonForce-ZHITO</a>",
+                "credit": "<a href=\"\"></a>",
+                "url": "static/images/DragonForce-Zhito Technology-2026.png"
+            },
+            "text": {
+                "headline": "Zhito Technology Targeted by DragonForce; 113.66 GB of Data Allegedly Leaked",
+                "text": "On October 24, 2026, the DragonForce ransomware group listed Chinese commercial-vehicle autonomous-driving company Zhito Technology on its leak site, claiming to have stolen 113.66 GB of data and publishing files it said had been taken.<br/><br/>Zhito Technology is a commercial-vehicle autonomous-driving company established in 2019 as a joint venture between Plus.ai and FAW Jiefang. It helped bring the FAW Jiefang J7 intelligent heavy truck into mass production."
+            },
+            "start_date": {
+                "month": "10",
+                "day": "24",
+                "year": "2026"
+            },
+            "group": "event"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://news.dealershipguy.com/p/honda-in-outage-enters-second-day-leaving-dealers-without-critical-system-access\">Honda’s iN system back offline after technical issues, intermittent outages expected to continue</a>",
+                "credit": "<a href=\"\"></a>",
+                "url": "static/images/HONDA-IN-INCIDENT.jpg"
+            },
+            "text": {
+                "headline": "Honda iN Dealer System Offline for Two Days Following Cybersecurity Incident",
+                "text": "On October 27, 2026, American Honda confirmed a cybersecurity incident involving iN (Interactive Network), its core business platform for dealers, and proactively took the system offline as a precaution while it investigated. The outage affected Honda and Acura dealers across the United States, as well as Powersports dealers. During the disruption, dealers could not submit finance applications, view recall alerts and new incentive information, complete retail delivery reports (RDRs), or perform payoff and VIN lookups. Parts departments reverted to ordering by email using Excel spreadsheets, while some dealers relied on third-party parts-lookup websites and the Lightspeed system to continue operating. iN was restored on the morning of October 29, while the official investigation remained ongoing.<br/><br/>A Honda spokesperson stated: “Honda recently identified a cybersecurity incident involving Honda's Interactive Network (iN). As a precaution, Honda took the iN offline to allow for a proper investigation and ensure the protection of our system. At this time, we have not identified evidence that customer information was accessed, and our investigation remains ongoing.” In other words, Honda had not identified evidence that customer information was accessed. The nature of the attack, the initial access vector, and any data impact had not been disclosed. Industry media and dealer communities speculated that the incident might be related to ransomware, but no ransomware group had claimed responsibility as of the report date."
+            },
+            "start_date": {
+                "month": "10",
+                "day": "27",
+                "year": "2026"
+            },
+            "group": "event"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://ag.ny.gov/press-release/2026/attorney-general-james-secures-220-million-general-motors-selling-drivers\">Attorney General James Secures $220 Million from General Motors</a>",
+                "credit": "<a href=\"\"></a>",
+                "url": "static/images/attorney-general-james-secures-220-million-general-motors-selling-drivers.png"
+            },
+            "text": {
+                "headline": "General Motors Reaches US$220 Million Settlement Over Sale of Smart Driver Data",
+                "text": "On October 29, 2026, New York Attorney General Letitia James, together with attorneys general from 35 other states and the District of Columbia, reached a multistate settlement totaling US$220 million with General Motors (GM) over allegations that the company collected and sold driving-behavior and location data without obtaining consumers' valid consent. New York State will receive US$12,054,341. The investigation concerned GM's Smart Driver program, which operated from 2016 to 2024 and used connected-vehicle services to record driving behavior, including trip start and end times, trip frequency, hard braking, rapid acceleration, and speeding. More than 700,000 New York vehicle owners enrolled in the program.<br/><br/>GM provided the driving data to data brokers such as Verisk and LexisNexis, which in turn supplied it to insurance companies for driver-behavior analysis and insurance pricing. The data included identifiable trip and driving information. The investigation also found that, during some dealership sales processes, GM combined OnStar and Smart Driver enrollment, and some dealership employees accepted service terms on behalf of vehicle owners without their consent. From 2020 to 2024, GM also used bonuses and dealer rankings to encourage employees to increase enrollment. In addition, the OnStar App incorrectly showed more than 370,000 users that they were not enrolled in Smart Driver, even though GM continued collecting and sharing their data. GM later canceled those users' enrollment, but historical data remained with data brokers and insurers.<br/><br/>The settlement requires GM to obtain clear, affirmative consent before collecting or sharing consumers' driving and location data, establish privacy-assessment mechanisms for internal and third-party data practices, and strengthen dealer oversight and employee training. GM must pay US$220 million to the participating states and implement the relevant data-protection requirements. The settlement does not constitute an admission of the allegations or legal liability by GM, and it does not provide direct individual compensation to affected consumers. GM discontinued the Smart Driver program in 2024."
+            },
+            "start_date": {
+                "month": "10",
+                "day": "29",
+                "year": "2026"
+            },
+            "group": "event"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://www.autonews.ru/news/6ae87edd9a79478d050ecab3\">Autonews</a>",
+                "credit": "<a href=\"\"></a>",
+                "url": "static/images/Li Auto hijack.webp"
+            },
+            "text": {
+                "headline": "Li Auto Owner in Russia Has Main Account Hijacked and Is Extorted; Vehicle Functions Locked Pending Payment",
+                "text": "On November 2, 2026, Russian automotive media outlet autonews.ru reported an account-hijacking and extortion incident targeting Li Auto owners in Russia. After attackers took over an owner's primary app account—which functions as a digital key—the vehicle's screen went dark, air conditioning and remote functions were locked, and some vehicles could not be started. The head unit displayed a Chinese message saying “Please activate first.” The attackers then contacted owners and demanded payment to unlock the vehicles. Authorized Russian dealer Sinomach Auto confirmed the incident. A co-founder of an owners' club said approximately 20 victims were known, while the actual number might be several times higher. This was the second wave following an initial wave in summer 2025. The extortion demand had fallen from 200,000–250,000 rubles at that time to 35,000–45,000 rubles, suggesting a more standardized, high-volume operation. A defense based on registration through eSender virtual numbers had reportedly been bypassed, and accounts using regular paid phone numbers could still be rebound through official procedures.<br/><br/>The attack chain reportedly began with attackers using a leaked insurance database to identify owners through their VINs. They then took over accounts through one of two methods: submitting forged documents to a mobile operator to obtain a replacement SIM card, or persuading owners to provide verification codes to service providers offering “language modification” or firmware services. The process required no physical access to the vehicle and did not rely on a head-unit or cloud vulnerability; instead, attackers abused legitimate account-recovery procedures to take control. The earliest known case involved an L7 owner who was affected on October 28. Russian outlet Techora reported that ZEEKR owners were also affected by the same wave, with demands of up to 80,000 rubles. CNews reported on November 3 that no reliable protection method was then available.<br/><br/>The central risk is that a connected-vehicle account can be equivalent to control of the vehicle. Attackers may not need to exploit a software vulnerability if they can use a VIN, owner identity information, SIM replacement, or verification-code social engineering to take over an account and remotely lock the vehicle, disable functions, and extort the owner. The reported impact on ZEEKR owners also suggests that the same method may be reusable across brands."
+            },
+            "start_date": {
+                "month": "11",
+                "day": "2",
+                "year": "2026"
+            },
+            "group": "event"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://github.com/coopermarino/2022-cerato-au-jailbreak\">coopermarino/2022-cerato-au-jailbreak</a>",
+                "credit": "<a href=\"\"></a>",
+                "url": "static/images/2022-cerato-au-jailbreak.png"
+            },
+            "text": {
+                "headline": "Security Research on Kia Cerato Gen5W Head Unit Reveals USB Media-Parsing Flaws and Firmware-Update Weaknesses",
+                "text": "On November 4, 2026, GitHub user coopermarino published security research on the LGE Gen5W head unit in the Australian version of the 2022 Kia Cerato. The system uses an Intel Apollo Lake x86-64 platform and Linux 4.1.27 kernel. The researcher listed 15 security issues, including three media-parsing zero-days, multiple publicly known CVEs, and weaknesses in the firmware-update chain, cryptographic keys, and certificate management.<br/><br/>In media parsing, three zero-day vulnerabilities were found in lms_asf.so and could be triggered by specially crafted WMA files on USB storage devices. An integer-underflow issue could create an approximately 4 GB heap-overflow write primitive. Combined with a separate out-of-bounds heap read, the researcher proposed a further path toward code execution. Because the media-scanning service runs as root, the vulnerabilities have significant impact. The researcher confirmed on a real vehicle that they could trigger a service-crash loop. In addition, the libebml 1.3.4 library used by the head unit is affected by CVE-2021-3405, CVE-2023-52339, and CVE-2019-13615. The GStreamer ASF demuxer is also associated with CVE-2026-2920, with a CVSS score of 7.8.<br/><br/>The firmware-update chain had six reported issues, including decrypted data being output before RSA signature verification completes, an approximately 15-second time-of-check/time-of-use (TOCTOU) window between signature verification and file extraction, and an AES-128-CBC firmware key shared across multiple Gen5W head units. CVE-2023-26246 concerns the normal USB update process continuing even after hash verification fails. The researcher believes that combining these weaknesses could allow unauthorized firmware modification and root access. The study also found that 13 sub-updaters lack conventional cryptographic integrity checks, kernel-image updates lack signature verification, and the firmware contains an Android Auto-related RSA private key and certificate, potentially affecting update security and session authentication between the head unit and a phone."
+            },
+            "start_date": {
+                "month": "11",
+                "day": "4",
+                "year": "2026"
+            },
+            "group": "vulnerability"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://www.jjckb.cn/20261107/86b7f13c7ba94de4855b0c6bbe467248/c.html\">多家车企辟谣虚假“召回”短信</a>",
+                "credit": "<a href=\"\"></a>",
+                "url": "static/images/MULTI-RECALL-FRAUD-29e306518b5bd6a228f4c55f5d64d8b4f0be29ba.jpeg"
+            },
+            "text": {
+                "headline": "Scammers Send Fake Vehicle-Recall Notices Impersonating More Than 20 Automakers in China",
+                "text": "Since November 2026, fraudulent campaigns impersonating automakers and issuing fake vehicle-recall notices have been reported in multiple parts of China. More than 20 brands were affected by the impersonation, including BYD, Volkswagen, BMW, Toyota, Audi, Great Wall Motor, ZEEKR, Li Auto, and Xiaomi Auto. Scammers sent forged “Vehicle Recall Notices” through ordinary SMS messages, iMessage, and other channels, falsely claiming that vehicles had safety defects involving airbags, braking, or steering. The messages used forged company seals, regulatory information, and recall documents, and included phishing links or QR codes. Some messages contained owners' names, license-plate numbers, and other personal or vehicle information. They used urgent language such as “complete the process within two hours” or “warranty coverage will be canceled if you miss the deadline” to pressure recipients into submitting personal information, bank-card details, and verification codes.<br/><br/>From November 5 to 6, several automakers, including Volkswagen, Li Auto, BMW, and BYD, issued statements or warnings denying the authenticity of the notices. BYD's anti-rumor office warned owners on November 6 to beware of scams involving fake vehicle-recall notices. On November 13, Beijing police said that more than 20 automotive brands had been impersonated. Police also disclosed a case in which a vehicle owner clicked a fake recall link, downloaded meeting software, and enabled screen sharing before being tricked into transferring more than RMB 270,000. The source through which the scammers obtained the personal and vehicle information used in the campaign has not been established."
+            },
+            "start_date": {
+                "month": "11",
+                "day": "6",
+                "year": "2026"
+            },
+            "group": "event"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://samcurry.net/forgerock\">Hacking ForgeRock - Sam Curry</a>",
+                "credit": "<a href=\"\"></a>",
+                "url": "static/images/banner-crayon.webp"
+            },
+            "text": {
+                "headline": "Sam Curry Discloses ForgeRock Identity-System Exploit Chains at Two Automakers, Enabling Remote Vehicle Unlocking and Starting",
+                "text": "On November 7, 2026, security researchers Sam Curry and Shubham Shah published research into connected-vehicle identity systems at two unnamed automakers. Both companies used ForgeRock Access Management and OpenIDM to manage owner accounts and authentication. The researchers found that the public-facing web application firewall (WAF) and the backend Java Servlet container parsed URL paths differently. By using encoded slashes, path parameters, and similar techniques, they bypassed access restrictions and reached a hidden Apache Felix web console that still used the default `admin:admin` credentials. They then used ConfigMgr to configure an OpenIDM scheduled task and inject a Groovy script, installing an OSGi bundle in the identity-management service process and ultimately achieving command execution on production servers.<br/><br/>After obtaining server-side execution, the researchers extracted OpenIDM administrator credentials from the process environment. Through local interfaces, they queried and modified vehicle-owner accounts, including changing email addresses and passwords. They then completed a normal ForgeRock login and OAuth token exchange to obtain access tokens with privileges equivalent to those of the official owner app. Using these tokens, the researchers could retrieve vehicle locations, telemetry, and account information, and invoke connected-vehicle APIs to send remote-control commands. They validated the full chain against real accounts and vehicles in the United States, confirming operations including unlocking vehicle doors, starting the engine, and subsequently stopping and locking the vehicle. Both automakers fixed the issues and rotated affected credentials within approximately two hours of receiving the report. The companies were not identified in the research."
+            },
+            "start_date": {
+                "month": "11",
+                "day": "7",
+                "year": "2026"
+            },
+            "group": "vulnerability"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://nexuswebsecurity.com/sgs-data-breach\">SGS Data Breach - Nexus Web Security</a>",
+                "credit": "<a href=\"\"></a>",
+                "url": "static/images/SGS-Data-Breach_-French-Vehicle-Inspection-Alert.webp"
+            },
+            "text": {
+                "headline": "SGS France Vehicle-Inspection Database Offered for Sale: Seller Claims 96 GB of Data on 22.7 Million People",
+                "text": "On November 8, 2026, a user named ChimeraZ posted a data-sale advertisement on a cybercrime forum, claiming to possess data from the French vehicle-inspection business of Swiss inspection and certification group SGS and providing samples. The seller claimed that the files totaled approximately 96 GB and contained about 259 million records relating to 90.8 million vehicles, 74.7 million inspections, and approximately 22.7 million people, spanning roughly 18 years. The alleged fields included names, addresses, email addresses, telephone numbers, license-plate numbers, VINs, vehicle makes and models, mileage, and inspection dates. No passwords or bank-account information were identified in the samples reviewed. These figures and fields are based on the seller's claims and sample analysis and have not been independently verified; the number of records is not equivalent to the number of affected individuals.<br/><br/>On November 14, SGS confirmed a cybersecurity incident involving its online appointment-management system and sent a data-incident notice to customers. The potentially affected information included customer names, addresses, email addresses, telephone numbers, and vehicle registration numbers. On November 17, the French newspaper Le Monde provided further reporting, stating that the affected operations involved the Sécuritest, Auto Sécurité France, and Vérif’Autos inspection networks. SGS has not disclosed the actual number of affected people or confirmed the data volume claimed by the seller. Public reports also indicate that vehicle-inspection software provider Auto-Planning experienced a separate data breach and confirmed an attack, but there is currently no evidence directly linking that incident to the data in the SGS sale post. The attackers' access path and the scope of the data exposure remain under investigation.<br/><br/>SGS (Société Générale de Surveillance) is an international inspection, testing, and certification group headquartered in Switzerland, with laboratories and business operations in many countries and regions. SGS France is its French business entity, covering industries including manufacturing, automotive, energy, environment, and consumer products. In the French vehicle-inspection market, SGS operates technical-inspection networks under the Auto Sécurité, Sécuritest, and Vérif’Autos brands. It has nearly 2,000 inspection centers and is one of the country's major vehicle-inspection service providers."
+            },
+            "start_date": {
+                "month": "11",
+                "day": "8",
+                "year": "2026"
+            },
+            "group": "event"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://nsec.sjtu.edu.cn/publications/2026/CCS_26a_Yanbo_IVIHunter_camera_ready.pdf\">Head Unit at Risk - ACM CCS 2026</a>",
+                "credit": "<a href=\"\"></a>",
+                "url": "static/images/CCS-IVIHUNTER-RESEARCH-6682a402246c09b839a71c21e6c67de029bda9df.png"
+            },
+            "text": {
+                "headline": "IVIHunter Research Demonstrates Cross-Domain Attack Paths in Head Units, Enabling BYD Vehicle Monitoring and ADAS Function Manipulation",
+                "text": "In November 2026, a team from the NSEC Laboratory at Shanghai Jiao Tong University published the paper “Head Unit at Risk: Cross-Domain Attacks via In-Vehicle Infotainment Systems” at ACM CCS 2026 and introduced IVIHunter, a tool for cross-domain security analysis of in-vehicle infotainment systems. The researchers obtained four head units through repair channels: a BYD Qin Plus DiLink 3.0, a BYD Song Plus DiLink 4.0, a Lynk & Co 06 LYNK OS L, and a unit based on Android Automotive OS 12L. Without requiring complete vehicles, they reverse-engineered system-level vehicle-control applications, combined automated UI interaction with CAN-traffic analysis, and identified 230 vehicle-control functions and 629 corresponding CAN messages. The BYD head units covered control domains including intelligent access, energy, chassis, body, and engine functions.<br/><br/>The team validated two attack paths on a BYD Qin Plus head unit. First, it used an unprotected CanDataCollectService broadcast interface to modify the vehicle-data upload address. Combined with unencrypted HTTP configuration communications, this enabled a man-in-the-middle attack and remote monitoring of vehicle-status information. Second, after obtaining privileged access to the head unit, the researchers analyzed vehicle-control application call chains to locate hidden ADAS control interfaces. They used Java reflection to interfere with driver-assistance functions including intelligent cruise control, lane keeping, and automatic emergency braking, involving ten functions.<br/><br/>The research discussed two publicly disclosed CVEs: **CVE-2025-28169 (CVSS 8.1)** concerns unencrypted broadcasts sent from the BYD Qin PLUS DM-i DiLink OS 3.0 to the manufacturer's cloud, allowing an attacker with a network man-in-the-middle position to intercept or modify communications; **CVE-2024-54728 (CVSS 6.5)** concerns improper access control for system logs, allowing an unauthorized attacker to access Logcat logs and potentially expose sensitive information contained in them. The first issue concerns cloud-communication security, while the second concerns system-log access control; neither is a vulnerability in the CAN protocol itself. The team released parts of IVIHunter's implementation, including AppAnalyzer, for static analysis and backward slicing of vehicle-control apps, and AutoTrigger, for automatically triggering vehicle-control functions and extracting messages."
+            },
+            "start_date": {
+                "month": "11",
+                "day": "15",
+                "year": "2026"
+            },
+            "group": "vulnerability"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-02\">Elecbrakes EB2, VM1, ELBC2000</a>",
+                "credit": "<a href=\"https://elementdigital.com.au/blog/brake-check-trailer-brakes-over-bluetooth/\">Brake Check: Hijacking Trailer Brakes Over Bluetooth</a>",
+                "url": "static/images/brake-check-trailer-brakes-over-bluetooth.DnATki-Y_CCfUk.webp"
+            },
+            "text": {
+                "headline": "Element Digital Reports Bluetooth Security Flaws in Elecbrakes Trailer Brake Controllers, Allowing Unauthenticated Remote Brake Activation and Adjustment",
+                "text": "On November 19, 2026, Patrick Forck and Jeremy McCarthy of Australian security research team Element Digital published research on Elecbrakes trailer brake controllers, disclosing Bluetooth control-authentication, command-replay, and firmware-update security issues in three products: EB2, VM1, and ELBC 2000. The research began after the team found that an in-vehicle remote control had unexpectedly connected while driving to the brake controller of a nearby trailer. The researchers then reverse-engineered the Android app, identified 47 BLE GATT characteristics on the device, and built a test tool using Chrome Web Bluetooth to analyze its wireless control protocol.<br/><br/>The Elecbrakes brake-control interface requires no Bluetooth pairing, PIN, or identity authentication. Any Bluetooth device within range can write a four-byte command to the controller, directly triggering trailer braking and adjusting brake force through a parameter in the command. The researchers tested their own equipment on a closed road and confirmed that different parameter values produced noticeably different braking effects; the maximum-force command significantly increased trailer deceleration. They also found that control commands lack replay protections such as sequence numbers, nonces, and session tokens, and that the device retains the last control command across connections. An attacker could therefore read and replay a previous command. In addition, the firmware-update process relies mainly on CRC32 checks and has no apparent digital-signature mechanism. The update handshake uses a fixed value, and the decryption key is embedded in the mobile app. However, the researchers did not install modified firmware, so persistent compromise through firmware modification has not been verified on a physical device. The issues were assigned three CVEs:<br/>· CVE-2026-96805 (CVSS 9.6): lack of authentication for critical brake-control functions, allowing unauthorized activation, adjustment, or release of braking.<br/>· CVE-2026-125273 (CVSS 9.6): lack of command-replay protection and integrity protection.<br/>· CVE-2026-124281 (CVSS 6.1): insufficient protection of the firmware-update channel, potentially allowing unauthorized firmware modification.<br/><br/>The research was reported to the vendor on May 18, 2026. On July 6, Elecbrakes released firmware version 3.0.4.4.3 for EB2 and 1.3.4.2.1 for VM1, adding authentication, encryption, and connection binding to protect the brake-control interface. Users must update through the mobile app. The vendor later confirmed that the discontinued ELBC 2000 was also affected, but no fix was available as of publication. CISA issued advisory ICSA-26-323-02 on November 19."
+            },
+            "start_date": {
+                "month": "11",
+                "day": "19",
+                "year": "2026"
+            },
+            "group": "vulnerability"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"http://incptbug3ziqym4rhgsj7h7hbpzt3v4ympcf42gsdb5haqq237fziaad.onion/\">AutoZone-Inception</a>",
+                "credit": "<a href=\"http://2xigbbzpbgtqvgjtqfcbv23gjyf6qq3br2ogmntfgwh2u5fanii7egid.onion/autozone/\">Leaked</a>",
+                "url": "static/images/AutoZone-Inception_202611.png"
+            },
+            "text": {
+                "headline": "AutoZone Targeted by Inception Ransomware Group; 22 GB of Data Allegedly Leaked",
+                "text": "On November 19, 2026, the Inception ransomware group listed U.S. automotive-parts retailer AutoZone on its dark-web leak site, claiming to have stolen approximately 22 GB across 23,562 files. After the extortion deadline expired, the group marked the listing as leaked. Inception said the data included 827 ServiceNow incident folders and operating manuals concerning LDAP logins, AZ Rewards membership issues, failed PayPal orders, Cisco contact-center outages, store outages in Brazil and Mexico, GitLab licensing issues, and GlobalProtect VPN configurations.<br/><br/>Inception is a data-extortion group first observed in November 2026. Its reported tactics involve telephone-based social engineering combined with spoofed “legal notice” pages to steal Okta single sign-on credentials and trick victims into approving multifactor authentication (MFA) requests. The spoofed domain legal-autozone.com was registered three days before the AutoZone data-leak incident was first publicly reported, consistent with the group's reported pattern of registering lure domains."
+            },
+            "start_date": {
+                "month": "11",
+                "day": "19",
+                "year": "2026"
+            },
+            "group": "event"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"http://incptbug3ziqym4rhgsj7h7hbpzt3v4ympcf42gsdb5haqq237fziaad.onion/\">Inception-Lucid</a>",
+                "credit": "<a href=\"http://2xigbbzpbgtqvgjtqfcbv23gjyf6qq3br2ogmntfgwh2u5fanii7egid.onion/lucidmotors/\">Leaked</a>",
+                "url": "static/images/Lucid-Inception-202611.png"
+            },
+            "text": {
+                "headline": "Lucid Motors Targeted by Inception Ransomware Group; 58 GB of Data Allegedly Leaked",
+                "text": "On November 21, 2026, the emerging ransomware group Inception listed U.S. electric-vehicle manufacturer Lucid Motors on its dark-web leak site with the status “leaked”; the ransom deadline had passed. The group claimed to have stolen approximately 58 GB across 79,303 files. The alleged contents included SAP service accounts and email distribution lists, SAP permission-provisioning documents, supplier data-migration templates, HR and 401(k) materials, employee equity documents, battery-recycling and scrap-cost estimates, procurement procedures, VINs for Lucid Air test-fleet vehicles, Atlassian API tokens, and domains belonging to more than 30 suppliers. The claimed volume and data categories came from the group and had not been verified by Lucid Motors or independent forensic analysis.<br/><br/>Inception first appeared in November 2026 and used similar methods against several companies in a short period, including AutoZone, AMD, and Pepsi."
+            },
+            "start_date": {
+                "month": "11",
+                "day": "12",
+                "year": "2026"
+            },
+            "group": "event"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://hardwear.io/talks/zero-click-full-chain-rce-in-volkswagen-transporter-t6-1-from-bluetooth-baseband-to-application-processor/\">Zero-Click Full Chain RCE in Volkswagen Transporter T6.1: From Bluetooth Baseband to Application Processor</a>",
+                "credit": "<a href=\"\"></a>",
+                "url": "static/images/zero-click-full-chain-rce-in-volkswagen-transporter-t6-1.png"
+            },
+            "text": {
+                "headline": "Zero-Click Remote Code Execution in Volkswagen Transporter T6.1: From Bluetooth Baseband to Application Processor",
+                "text": "On November 20, 2026, Hardwear.io NL 2026 announced a presentation by Mikhail Evdokimov, senior security researcher at PCA Cyber Security, titled “Zero-Click Full Chain RCE in Volkswagen Transporter T6.1: From Bluetooth Baseband to Application Processor.” The research demonstrated a remote exploitation chain on the Volkswagen Transporter T6.1 infotainment system that required no user interaction. The chain first achieved arbitrary code execution in the Bluetooth baseband, then moved laterally from the baseband to the application processor and obtained root privileges, ultimately taking full control of the head unit.<br/><br/>The vulnerabilities began with an MTU-window flaw in the Bluetooth baseband. A pool-object overflow and arbitrary-address allocation then enabled code execution in the baseband. The researchers subsequently exploited a protocol-buffer overflow between the baseband and application processor to obtain root privileges on the head unit. The complete exploit required no user click, pairing confirmation, or physical access."
+            },
+            "start_date": {
+                "month": "11",
+                "day": "20",
+                "year": "2026"
+            },
+            "group": "vulnerability"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://pcacybersecurity.com/resources/advisory/vulnerabilities-in-vw-id4-meb-icas3-infotainment\">Vulnerabilities in Volkswagen ID.4 MEB ICAS3 Infotainment</a>",
+                "credit": "<a href=\"https://pcacybersecurity.com/files/8358952b-6cfe-4afb-87cb-575c376e0961\">HEAD UNIT TAKEOVER WITH PHYSICAL IMPACT ON MODERN EVS - Nullcon Berlin 2026</a>",
+                "url": "https://youtu.be/5JVYiwI7X8M"
+            },
+            "text": {
+                "headline": "PCA Discloses Seven Vulnerabilities in Volkswagen ID.4 ICAS3 Head Unit and a QNX Root Exploit Chain",
+                "text": "On December 1, 2026, PCA Cyber Security disclosed seven vulnerabilities in the ICAS3 infotainment system of a 2021 Volkswagen ID.4 on the MEB platform. The issues were numbered PCA_ID4_005 through PCA_ID4_011 and rated by the vendor as three High and four Medium, with a maximum CVSS score of 8.2. ICAS3 is the MEB platform's central infotainment domain controller, manufactured by LG Electronics. The evaluated firmware was version 0561. The system uses a QNX hypervisor to host an AGL Linux virtual machine, with Bluetooth and Apple CarPlay services running inside the AGL VM. PCA submitted its report to Volkswagen CSIRT in June 2024. Volkswagen said patches would continue to be released through August 2026 and requested a disclosure delay. PCA agreed to postpone disclosure until the third quarter of 2026. The research was subsequently presented at Nullcon Berlin 2026 and escar EU 2026. CVE applications were submitted to ASRG in August 2026, but identifiers had not been assigned at the time of the announcement.<br/><br/>PCA chained the seven vulnerabilities with four OpenSynergy BlueSDK Bluetooth vulnerabilities disclosed in the PerfektBlue research. Entry into the AGL virtual machine through nearby Bluetooth or CarPlay USB (the latter path was not fully mitigated) could be followed by privilege escalation using an empty root password, persistence through write access to an HMI startup script, and escape to the host QNX system through command injection in the displaymgr screenshot interface. Finally, write access to the tcpsniff configuration could be used to escalate to root and fully compromise the host. Demonstrated impacts included real-time tracking of vehicle location and speed, screen hijacking, eavesdropping and recording cabin audio through the in-vehicle microphone, reading text messages and contacts from a paired phone, manipulating text-to-speech voice-assistant output, and controlling body components such as the sunroof, heater, and wipers.<br/><br/>· PCA_ID4_005: QNX host displaymgr service; CWE-20 improper input validation; CVSS 8.2 (High). The screenshot interface does not sanitize the filename parameter, which is passed to system() and results in command injection, enabling escape from the AGL VM to QNX.<br/>· PCA_ID4_006: QNX host MgrLog/TCPSniffer chain; CWE-276 incorrect default permissions; CVSS 7.8 (High). The mgrlog group can write to tcpsniff.conf, allowing command injection through the root-owned tcpdump parsing configuration and escalation from displaymgr to root.<br/>· PCA_ID4_007: VW HMI in the AGL VM; CWE-276 incorrect default permissions; CVSS 6.7 (Medium). The HMI startup script runHMI.sh is writable, allowing injected commands to execute again after each IVI reboot and provide persistence.<br/>· PCA_ID4_008: Local account in the AGL VM; CWE-258 empty password; CVSS 7.8 (High). The root password in /etc/shadow is empty, allowing escalation to AGL root through su.<br/>· PCA_ID4_009: CarPlay iAP2 USB protocol stack; CWE-121 stack-based buffer overflow; CVSS 6.6 (Medium). The LinkKey parameter lacks length validation and overflows a stack buffer when copied.<br/>· PCA_ID4_010: CarPlay iAP2 USB protocol stack; CWE-120 buffer copy without length validation; CVSS 6.6 (Medium). USB TransportID triggers a heap overflow, while BT TransportID triggers a stack overflow.<br/>· PCA_ID4_011: CarPlay iAP2 USB protocol stack; CWE-125 out-of-bounds read; CVSS 5.9 (Medium). The parameter-length field can exceed the actual message length, causing an out-of-bounds read during serialization and exposing iAP2 process memory."
+            },
+            "start_date": {
+                "month": "12",
+                "day": "1",
+                "year": "2026"
+            },
+            "group": "vulnerability"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"http://aoqinwwrizxbrwm3qb6l4jzgujgmcetp4jaug7fqylbf3xcwqwzvbuid.onion/\">Aoqin-GaoFa<a>",
+                "credit": "<a href=\"\"></a>",
+                "url": "static/images/Gaofa-AOQIN-202612.png"
+            },
+            "text": {
+                "headline": "Ningbo Gaofa Targeted by Aoqin; 300 GB of Data Allegedly Leaked, Including Contracts and Customer Information",
+                "text": "On December 1, 2026, the ransomware group Aoqin listed Chinese automotive-parts supplier Ningbo Gaofa Automotive Control System Co., Ltd. (stock code 603788) on its leak site. The group claimed to have stolen approximately 300 GB of data, including contracts and customer information, confidential and trade-secret materials, technical data, and personal data. The listing showed the status as “negotiating” and demanded that the company make contact before 03:20 UTC on December 8, 2026, or face publication of all the data. Screenshots presented as proof of the leak included a VMware ESXi management console, an SVN file server, and screenshots of employee computer desktops.<br/><br/>Founded in 1999, Ningbo Gaofa primarily manufactures electronic shifters and actuators; AT, CVT, DCT, and AMT shifters; electronic accelerator and brake pedals; control cables; and electric air-conditioning compressors. Its customers include more than 30 automakers, such as FAW-Volkswagen, SAIC Volkswagen, SAIC-GM, SAIC-GM-Wuling, JMC Ford, Geely, Great Wall Motor, Changan, BYD, NIO, XPeng, Chery, and JAC."
+            },
+            "start_date": {
+                "month": "12",
+                "day": "1",
+                "year": "2026"
+            },
+            "group": "event"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"http://everestndkvzcibcje2cqxhre2hmmybl3rn2gwzwsblz7gx6uryn5rad.onion/news/toyota\">Everst-Toyota</a>",
+                "credit": "<a href=\"https://newsroom.toyota.co.id/news/pengungkapan-data-operasional-perusahaan-tanpa-izin?trk=public_post_comment-text\">Official TMMIN statement</a>",
+                "url": "static/images/Toyota-Everest-202612.png"
+            },
+            "text": {
+                "headline": "Toyota Motor Manufacturing Indonesia Targeted by Everest; 1.8 TB of Operational Data Allegedly Exposed",
+                "text": "On December 4, 2026, the Everest ransomware group listed PT Toyota Motor Manufacturing Indonesia (TMMIN) on its leak site, claiming to have stolen approximately 1.8 TB of internal data. The alleged data covered operational materials, vehicle development and production plans, engines and batteries, software development, quality testing, suppliers and contracts, finance, and customer delivery records. The group threatened to publish the data within five to six days. On December 6, TMMIN confirmed to Indonesian media that it had suffered a cyberattack and that operational data had been leaked. The company said the attack had been partially contained and that critical information and consumers' personal data had not been exposed.<br/><br/>The ransomware group claimed that the stolen dataset totaled 1,823.14 GB across 741,099 files: 1,677.85 GB and 644,475 files from Indonesia, and 145.29 GB and 96,624 files from Malaysia. The categories reportedly covered factory operations and quality records; vehicle development and production plans; engines, batteries, CAD, and tooling; procurement contracts, finance, and audits; software source code and IT systems (including SPRINTS, Brug, Scanner Hub, TVECS/PBIS, and robot programs); and employee portals, travel, and laboratory data. For sensitive information, the Indonesia portion reportedly contained 14,286 deduplicated email addresses, 4,140 rows of names and dates of birth (2,480 unique combinations), six KTP identity cards, passport images, and payroll records. The Malaysia portion reportedly contained 381,139 unique VINs, of which 65,459 were associated with customer names, companies, or customer codes, and 53,498 unique customer codes. It also included address, telephone, email, and NRIC fields; 264,921 registered VINs were marked as Malaysian."
+            },
+            "start_date": {
+                "month": "12",
+                "day": "4",
+                "year": "2026"
+            },
+            "group": "event"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://m-en.yna.co.kr/view/AEN20261207004054320\">LG Energy Solution production halt - Yonhap</a>",
+                "credit": "<a href=\"https://www.koreatimes.co.kr/business/tech-science/20261207/lg-energy-solution-suspends-global-production-operations-after-cyberattack\">LG Energy Solution suspends global production after cyberattack</a>",
+                "url": "static/images/LG-cyberattack.png"
+            },
+            "text": {
+                "headline": "Cyberattack Halts Production at 15 LG Energy Solution Plants in Six Countries; All Sites Resume Within Approximately 87 Hours",
+                "text": "In the early hours of December 6, 2026, South Korean battery manufacturer LG Energy Solution (LGES) detected an external cyberattack. To prevent the attack from spreading, the company proactively shut down relevant network systems and suspended production at its global manufacturing sites. The disruption affected 15 plants in six countries: South Korea, China, the United States, Canada, Poland, and Indonesia, including Ochang Plants 1 and 2 in South Korea. On December 7, the company filed a production-disruption disclosure with the Korea Exchange, stating that the affected production business generated KRW 7.66 trillion in revenue in 2025, representing 32.4% of consolidated revenue of KRW 23.67 trillion that year. This figure represents the revenue associated with the affected business, not the financial loss caused by the cyberattack.<br/><br/>Production resumed in stages. On December 7, seven plants completed system checks and restarted production; the number subsequently increased to ten. On December 8, the number reached 13. On December 9, the final affected plant in China resumed operations, bringing all 15 sites back online. The interruption lasted approximately 87 hours from detection on December 6 to the full restoration of production on December 9. LG Energy Solution said it had reported the incident to the Korea Internet & Security Agency (KISA) and was investigating the possibility of ransomware, but had not confirmed the attack type. Its preliminary investigation found no evidence that technical materials or information had been stolen or that attackers had taken control of factory operations.<br/><br/>Separately, LG CNS, the IT-services company of the LG Group, detected signs of a suspected intrusion in a cloud-PC environment it operated for some affiliates. It isolated the relevant systems and suspended cloud-PC access for some employees. The attackers' identity, intrusion path, and final forensic findings had not been disclosed."
+            },
+            "start_date": {
+                "month": "12",
+                "day": "6",
+                "year": "2026"
+            },
+            "group": "event"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://www.mt.co.kr/industry/2026/12/11/2026121117270828822\">Kia Shop 90만 고객 정보 유출 - Money Today</a>",
+                "credit": "<a href=\"https://finance.biggo.com/news/01a90687-ee54-4455-bc60-a42f7adf93c5\">Fallout from NHN Cloud Hack Reaches South Korea's Kia Shop: Data of 900,000 Customers Leaked, Including Vehicle Identification Numbers</a>",
+                "url": "static/images/Kia Shop-NHN-attack.webp"
+            },
+            "text": {
+                "headline": "Kia Shop Hit by Cyberattack; Personal and Vehicle Information of Approximately 900,000 Customers Exposed",
+                "text": "On December 11, 2026, NHN Commerce, which operates the Kia Shop online-mall system, sent customers a notice about a personal-information breach. According to the NHN Commerce notice and a report by South Korean outlet Money Today, attackers illegally accessed Kia Shop servers through the server-operations facilities of a cloud service provider. Approximately 900,000 customers' personal information and vehicle-related data were reportedly exposed.<br/><br/>The unauthorized access to Kia Shop servers occurred from 18:54 on December 4 to 19:36 on December 5. Investigators found that attackers extracted personal information from the Kia Shop database between 19:16 and 19:17 on December 4. The data was then transmitted between 23:29 that day and 07:31 the following morning. NHN Commerce received a security-incident notification from the cloud provider at 22:09 on December 6 and confirmed the personal-information leak at 09:15 on December 9. It subsequently notified customers on December 11.<br/><br/>The exposed information included membership IDs, login IDs, names, linked information (CI), membership-management numbers, customer numbers, Shopby membership numbers, membership types, nicknames, and nickname-change histories. Vehicle-related information included vehicle identification numbers (VINs), license-plate numbers, vehicle names, model codes, contract numbers, and vehicle delivery dates. The breach linked customer identity information with vehicle identification, purchase, and delivery records, potentially increasing the risk of targeted impersonation, fraud, and phishing against vehicle owners.<br/><br/>The incident represents a further expansion of the impact of an NHN Cloud security incident. The same cloud-service incident had previously affected NHN Payco, exposing information relating to approximately 5.7 million individual members and 360,000 merchant members. SK Telecom's T'deal service also reported customer-information exposure. Public reports indicate that the affected system was Kia Shop hosted on NHN Cloud; there is currently no evidence that Kia's own information systems were directly compromised. NHN Commerce said it had blocked attacking IP addresses, isolated affected servers, inspected systems, replaced relevant authentication information, and reported the incident to the appropriate authorities."
+            },
+            "start_date": {
+                "month": "12",
+                "day": "11",
+                "year": "2026"
+            },
+            "group": "event"
+        }
     ]
 }

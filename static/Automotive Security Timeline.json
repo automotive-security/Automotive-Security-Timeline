@@ -2974,7 +2974,7 @@
         },
         {
             "media": {
-                "caption": "<a href=\"http://ransomocmou6mnbquqz44ewosbkjk3o5qjsl3orawojexfook2j7esad.onion/news/Nissan/\">Nissan_Everest</a>",
+                "caption": "<a href=\"http://ransomocmou6mnbquqz44ewosbkjk3o5qjsl3orawojexfook2j7esad.onion/news/Nissan/\">Nissan-Everest</a>",
                 "credit": "<a href=\"\"></a>",
                 "url": "static/images/nissan_everest_20260110.png"
             },
@@ -2988,6 +2988,23 @@
                 "year": "2026"
             },
             "group": "event"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://security.science/blog/charging-station-tls\">Who Actually Uses TLS? Measuring Charging Station Security in Germany</a>",
+                "credit": "<a href=\"https://arxiv.org/abs/2605.22151\">Market-Analysis-Driven Methodology for Assessing Charging Station Cybersecurity</a>",
+                "url": "static/images/German-CCS-TLS-statistic.png"
+            },
+            "text": {
+                "headline": "德国CCS快充桩安全配置调查:仅27.4%启用TLS",
+                "text": "德国英戈尔施塔特工业大学（THI）Security in Mobility 团队发布针对德国 CCS 直流快充网络的网络安全评估报告，研究重点为充电桩实际充电通信中的 TLS 加密部署情况。研究团队以充电运营商（CPO）和充电桩制造商的组合关系进行抽样，选取代表性设备开展现场通信测试，并将测试结果外推至具有相同运营商和制造商组合的其他设备。根据2025年12月的统计数据，德国共有44,313个 CCS 充电点，其中40,949个具有可识别的制造商信息，研究覆盖范围占德国 CCS 充电点总量的51.9%。<br/><br/>测试结果显示，评估范围内100%的充电桩支持 DIN SPEC 70121，超过90%支持 ISO 15118-2，但实际充电通信中启用 TLS 加密的比例仅为27.4%。研究还发现，相同制造商的充电设备在不同运营商网络中存在 TLS 配置差异，例如 EnBW 和 Aral 均使用 Alpitronic 设备，但实测 TLS 启用情况不同。研究团队同时公开了运营商与制造商映射关系、通信抓包数据、设备测试信息及配套测试工具，用于支持研究结果复现和后续分析。"
+            },
+            "start_date": {
+                "month": "1",
+                "day": "16",
+                "year": "2026"
+            },
+            "group": "vulnerability"
         },
         {
             "media": {
@@ -3015,6 +3032,23 @@
             "text": {
                 "headline": "商用滚动码RKES系统存在严重安全漏洞可导致车辆未授权解锁",
                 "text": "安全研究员Danilo Erazo对中国制造商MICCA AUTO ELECTRONICS CO., LTD.(广东中山市上塘路龙珠2号)生产的OEM汽车防盗系统(型号KE700/KE700+)进行了逆向工程分析,发现该遥控无钥匙进入系统(RKES)存在多个严重安全漏洞。<br/><br/>该系统在拉丁美洲、中美洲、欧洲和亚洲的汽车售后市场广泛销售。<br/>研究发现滚动码帧未加密,仅使用6位随机数(仅64种可能),可在1分钟内暴力破解;存在RollBack漏洞,攻击者可重放旧滚动码实现重放攻击;可完全克隆钥匙。<br/><br/>该事件暴露了汽车售后市场零部件安全监管的缺失,大量使用此类不安全售后RKES系统的车辆面临被盗风险。"
+            },
+            "start_date": {
+                "month": "2",
+                "day": "9",
+                "year": "2026"
+            },
+            "group": "vulnerability"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://plaxidityx.com/blog/blog-post/how-your-ev-charging-port-can-be-used-to-steal-your-car/\">How Your EV Charging Port Can Be Used to Steal Your Car</a>",
+                "credit": "<a href=\"\"></a>",
+                "url": "static/images/PlaxidityX-EVCC-VULN.png"
+            },
+            "text": {
+                "headline": "PlaxidityX披露电动汽车充电接口安全漏洞及车辆接管攻击",
+                "text": "2026年2月9日，PlaxidityX(前Argus) Threat Labs 研究员 Shaked Delara 发布电动汽车充电接口安全研究，披露了电动汽车充电通信控制器（EVCC）、充电桩软件及运营商后台中的3项安全问题。<br/>· CVE-2025-27071: 开源项目 open-plc-utils 的 SLAC 协议实现，因未校验报文中的数据组数量，导致栈缓冲区溢出，影响车辆及充电设备的 PLC 通信组件。<br/>· CVE-2024-37310: 开源项目 EVerest 充电框架 EvseV2G 模块的 V2GTP 协议解析，整数溢出可导致堆缓冲区溢出和远程代码执行，CVSS 评分为9.0。<br/>· 充电运营商后台 Spring Boot 管理功能配置不当，攻击者可访问 JVM Heap Dump 接口，获取服务器内存中的密码、密钥、内部代码及车辆 VIN 等信息。<br/><br/>研究进一步分析了从车辆外部充电接口进入车内网络的攻击路径：攻击者利用 EVCC 中的漏洞获取代码执行权限后，可通过其与车载 CAN 网络的连接发送任意 CAN 消息，进而绕过电子防盗机制，实现车门解锁和车辆启动。研究将充电接口作为车辆外部攻击入口，分析了充电通信组件与车载网络之间的安全边界问题。"
             },
             "start_date": {
                 "month": "2",
@@ -3110,6 +3144,23 @@
         },
         {
             "media": {
+                "caption": "<a href=\"https://gas.mercedes-benz.com.eg\">Mercedes-Benz Egypt - German Auto Service (GAS)</a>",
+                "credit": "<a href=\"http://lockbitapt67g6rwzjbcxnww5efpg4qok6vpfeth7wx3okj52ks4wtad.onion/post/33cd3932416d997324162442e6ef7cb8\">LockBit 5.0 - GAS</a>",
+                "url": "static/images/LOCKBIT5-BENZ_GAS.png"
+            },
+            "text": {
+                "headline": "奔驰埃及授权经销商GAS遭勒索组织LockBit 5.0攻，100.8GB数据泄露",
+                "text": "2026年4月14日，LockBit 5.0 勒索软件组织在其暗网数据泄露站点将GAS(German Auto Service）列为攻击目标。GAS 是 Mercedes-Benz 在埃及的授权经销商，运营网站为 gas.mercedes-benz.com.eg。LockBit 声称已获取该公司内部数据，并设置2026年4月18日12:43:31 UTC为赎金支付截止时间。随后，攻击者公开了相关数据下载信息，声称泄露数据包含28个分卷压缩包，总量约100.8 GiB，并提供 Torrent 下载种子。"
+            },
+            "start_date": {
+                "month": "4",
+                "day": "14",
+                "year": "2026"
+            },
+            "group": "event"
+        },
+        {
+            "media": {
                 "caption": "<a href=\"http://zohlm7ahjwegcedoz7lrdrti7bvpofymcayotp744qhx6gjmxbuo2yid.onion/r/dc227a632118c7c3f9c1e30d3715c607390ee1ae\">RansomHouse - Jiangsu Zenergy Battery</a>",
                 "credit": "<a href=\"\"></a>",
                 "url": "static/images/RansomHouse - Jiangsu Zenergy Battery.png"
@@ -3144,6 +3195,23 @@
         },
         {
             "media": {
+                "caption": "<a href=\"https://github.com/wheregoes/byd-dolphin-hacking\">byd-dolphin-hacking</a>",
+                "credit": "<a href=\"\"></a>",
+                "url": "static/images/BYD-DOLPHIN-VULN-763dfed77b7d8679363dd67d8a7493e77701dc39.png"
+            },
+            "text": {
+                "headline": "研究人员公开比亚迪海豚DiLink 3.0车机逆向研究，披露多项安全问题",
+                "text": "2026年5月，安全研究员 wheregoes 在 GitHub 发布针对比亚迪海豚（BYD Dolphin 2025/2026款）DiLink 3.0 车载信息娱乐系统的逆向研究，目标平台为 Android 10、Qualcomm QCM6125，固件版本为13.1.32.2507250.1。研究发现，设备 Bootloader 默认处于解锁状态（ro.boot.flash.locked=0），Verified Boot 标记为 Orange；CarPlay 服务进程 carplayserv 以 Root 权限运行并监听 TCP 7000 端口。此外，研究还发现 BydPermissionContext 存在客户端权限绕过问题，upgrade_server 缺少 Binder 调用权限检查，COTA 认证使用经过字符位移处理的 HMAC-SHA256 密钥，车机与 MCU 之间的 SPI 通信缺少 CRC 校验和 HMAC 消息认证。<br/><br/>研究人员进一步对车机内部服务、OTA 更新机制、云端控制链路及 CAN 总线接口进行了逆向分析，通过车机接口验证了 CAN 数据读写、车辆空调控制、仪表盘数据读取及 AVAS 声音控制等功能。研究还分析了运行于 Root 权限下的 CarPlay/AirPlay 服务，将其使用的旧版 AirPlay SDK 与 CVE-2025-24132 等公开漏洞关联，并开展了相关接口测试。2026年7月，研究人员继续更新仓库，公开了 MCU 云端控制通信链路、车身灯光控制、内核及 Binder 服务攻击面等分析结果。相关代码、固件分析资料、测试脚本和技术文档持续通过 GitHub 公开。"
+            },
+            "start_date": {
+                "month": "5",
+                "day": "7",
+                "year": "2026"
+            },
+            "group": "vulnerability"
+        },
+        {
+            "media": {
                 "caption": "<a href=\"https://oag.ca.gov/ecrime/databreach/reports/sb24-625558\">Breach Notification</a>",
                 "credit": "<a href=\"\"></a>",
                 "url": "static/images/nissan-employee-leak-ShinyHunters.png"
@@ -3161,7 +3229,24 @@
         },
         {
             "media": {
-                "caption": "<a href=\"http://z3wqggtxft7id3ibr7srivv5gjof5fwg76slewnzwwakjuf3nlhukdid.onion\">DragonForce</a>",
+                "caption": "<a href=\"https://tracexlabs.com/reports/bms-security-advisory-immediate-mitigation-for-ev-vehicles.pdf\">TraceX Labs ADV-2026-EV-004</a>",
+                "credit": "<a href=\"\"></a>",
+                "url": "https://youtu.be/4azBE9HFSXA"
+            },
+            "text": {
+                "headline": "印度电动三轮车BMS蓝牙未授权访问问题，可导致车辆行驶中断",
+                "text": "2026年7月2日，TraceX Labs 发布安全公告 ADV-2026-EV-004，披露部分低成本电动汽车电池管理系统（BMS）存在蓝牙接口未授权访问问题，涉及 JBD（Jiabaida）等厂商的智能 BMS 模块。相关设备存在未配置身份验证、保留默认凭据及蓝牙控制接口缺少访问权限检查等情况。攻击者可在蓝牙通信范围内，使用 BAT-BMS、LOSSIGY 等电池诊断应用连接兼容的 BMS，并访问电池充放电控制功能。通过关闭电池放电功能，可导致电池停止向车辆电机供电，使车辆在行驶过程中突然失去动力。<br/><br/>同期，印度社交媒体传播了利用 BAT-BMS 等应用控制电动三轮车电池的相关视频，涉及车辆行驶中断事件。TraceX Labs 估计，印度约有250万至350万辆电动三轮车可能涉及相关风险。2026年7月21日，印度重工业部在官方公告中确认，已收到有关通过公开可用的 BMS 应用关闭行驶中电动三轮车的安全问题报告，并指出部分低成本 BMS 使用默认凭据或未设置凭据，允许未授权用户连接并修改电池设置或关闭放电功能。7月22日，印度电子和信息技术部进一步披露，政府已于7月3日要求应用商店下架相关未授权使用的 BMS 应用。"
+            },
+            "start_date": {
+                "month": "7",
+                "day": "2",
+                "year": "2026"
+            },
+            "group": "vulnerability"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"http://z3wqggtxft7id3ibr7srivv5gjof5fwg76slewnzwwakjuf3nlhukdid.onion\">DragonForce-Momenta</a>",
                 "credit": "<a href=\"\"></a>",
                 "url": "static/images/Monenta-DraginForce-Ransom.png"
             },
@@ -3229,6 +3314,91 @@
         },
         {
             "media": {
+                "caption": "<a href=\"http://z3wqggtxft7id3ibr7srivv5gjof5fwg76slewnzwwakjuf3nlhukdid.onion/blog\">DragonForce - Intron Technology</a>",
+                "credit": "<a href=\"\"></a>",
+                "url": "static/images/DragonForce-Intron-2026.png"
+            },
+            "text": {
+                "headline": "英恒科技遭DragonForce勒索:声称窃取540.31GB数据",
+                "text": "2026年7月14日，勒索软件组织 DragonForce 在其 Tor 暗网数据泄露站点将英恒科技（Intron Technology Holdings Limited）列为受害目标，声称已窃取约540.31GB数据，并公布公司注册地址、官方网站等企业信息。英恒科技是一家汽车电子解决方案提供商，业务涉及新能源汽车、车身控制、汽车安全系统及动力总成等领域，为汽车制造商提供电子元器件及相关技术解决方案。"
+            },
+            "start_date": {
+                "month": "7",
+                "day": "14",
+                "year": "2026"
+            },
+            "group": "event"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://www.wired.com/story/a-device-hidden-in-cars-across-the-us-leaves-them-vulnerable-to-hacking-and-paralysis-patch-it-now/\">A Device Hidden in Cars Across the US Leaves Them Vulnerable to Hacking</a>",
+                "credit": "<a href=\"\"></a>",
+                "url": "static/images/KARR-KEY-VLUN.png"
+            },
+            "text": {
+                "headline": "UCSD披露KARR售后防盗器漏洞:约200万辆车共享单一蓝牙密钥",
+                "text": "2026年7月21日，加州大学圣迭戈分校（UCSD）研究团队公开售后汽车防盗系统 KARR Security System 的安全研究结果。该系统由 Acrisure Protection Group 提供，通常由汽车经销商安装在车辆仪表台下方，并通过蓝牙与手机 App 通信。研究团队发现，KARR-SWDS 设备使用统一的蓝牙认证密钥，研究人员通过逆向分析配套手机 App 获取相关密钥后，可以自行构造应用程序，在蓝牙通信范围内向安装该系统的车辆发送控制指令，实现车门解锁或上锁、关闭报警、触发喇叭和车灯，以及在发动机未运行时禁用点火等操作。研究团队结合蓝牙设备扫描数据及设备序列号分析，估算至少约220万辆汽车安装了存在漏洞的 KARR 设备，主要涉及美国南加州自2017年以来经销商销售的车辆。<br/><br/>研究还指出，即使车主没有购买或启用 KARR 的付费服务，设备在车辆售出后仍可能保持安装和运行状态，继续广播蓝牙信号并接受控制指令。研究人员还发现，公开的蓝牙扫描数据库可能记录相关设备的信号及位置历史，从而被用于追踪车辆活动。研究团队于2025年1月21日向厂商披露漏洞；Acrisure 于2026年7月20日发布固件更新，车主需要通过 KARR 手机 App 手动完成更新。该研究同时分析了 CarLink、Rockledge 等其他售后蓝牙汽车控制系统，但本次约220万辆的影响规模主要对应 KARR-SWDS 设备。"
+            },
+            "start_date": {
+                "month": "7",
+                "day": "21",
+                "year": "2026"
+            },
+            "group": "vulnerability"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://eaton-works.com/2026/07/27/my-eicher-hack\">My Eicher Hack - Eaton Works</a>",
+                "credit": "<a href=\"https://www.eichertrucksandbuses.com/support-solutions/my-eicher\">My Eicher</a>",
+                "url": "static/images/My Eicher.avif"
+            },
+            "text": {
+                "headline": "My Eicher车队管理平台API未授权访问，约74.8万客户及67.6万辆车数据面临暴露",
+                "text": "2026年7月27日，安全研究员 Eaton Zveare 公开披露印度商用车队管理平台 My Eicher 的多项 API 安全漏洞。该平台由 VE Commercial Vehicles（VECV）运营，VECV 是沃尔沃集团与 Eicher Motors 的合资企业，面向印度商用车客户提供车辆 GPS 定位、车队管理、实时仪表数据查看和电子围栏等功能。研究员在分析平台前端 JavaScript 中的 API 接口后，尝试直接访问用户 API 的上级路径，意外发现一组未认证的内部及管理员接口。通过这些接口，可以读取平台中的大量账户和车辆信息，包括约74.8万条客户记录、17.4万条用户记录、18.6万条人员记录、67.6万辆车的数据，以及约7.6万份用户上传的文件和图片，其中包含 Aadhaar 身份证件、驾驶证等敏感资料。此外，研究员还发现一个可返回自2021年以来约250万条 OTP 验证码记录的接口，以及根据手机号查询特定 OTP 的接口。<br/><br/>研究员进一步验证了账户接管路径：攻击者可以从用户列表中选取目标手机号，触发验证码发送，再通过未授权 API 查询对应 OTP 并完成登录，从而获得目标账户及其名下车队的管理权限。该方式会向目标手机号发送验证码，可能引起用户察觉。另一条路径是利用密码更新 API 修改账户密码，再通过新密码登录；研究员表示不确定该操作是否会向用户发送通知。账户接管后，可访问车队车辆位置、单车实时追踪信息、驾驶员仪表数据及其他车队管理功能。研究员于2025年11月3日向 VECV 报告问题，11月20日发现内部 API 已无法访问，主要漏洞得到修复。2026年7月27日公开披露后，研究员于7月28日补充说明，称其与 VECV 团队协作处理的其他安全问题也已修复，My Eicher 平台已得到保护，目前不存在对客户或车辆的持续威胁。"
+            },
+            "start_date": {
+                "month": "7",
+                "day": "27",
+                "year": "2026"
+            },
+            "group": "vulnerability"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://nmfta.org/news/nmfta-research-finds-bendix-ec80-safety-recalls-also-address-critical-cybersecurity-vulnerabilities\">NMFTA Research Finds Bendix EC80 Safety Recalls Also Address Critical Cybersecurity Vulnerabilities</a>",
+                "credit": "<a href=\"https://blackhat.com/us-26/briefings/schedule/?#tractor-ecu-re-when-a-noise-triggered-recall-is-secretly-a-security-patch-52431\">Tractor ECU RE: When a Noise Triggered Recall is Also a Security Patch</a>",
+                "url": "https://youtu.be/9_RTwdYla6M"
+            },
+            "text": {
+                "headline": "NMFTA逆向Bendix EC80召回固件，批露未公开的安全修复",
+                "text": "2026年8月6日，美国国家汽车货运交通协会‌（NMFTA）高级网络安全研究工程师 Ben Gardiner 在 Black Hat USA 2026 上公开 Bendix EC80 制动控制器固件逆向研究。研究针对2024年北美三家Class 8重型卡车制造商发起的EC80安全召回，分析召回前后的固件差异。研究团队通过逆向分析Windows固件更新工具ID9363，提取三个OEM版本EC80控制器的S12X微控制器固件，并使用IDA Pro、BinDiff及QBinDiff等工具开展二进制差分分析。结果发现，召回更新不仅调整了J2497电力线通信（PLC4TRUCKS）的噪声处理逻辑，还删除了EC80对J2497接收的多数J1587报文处理代码。<br/><br/>研究人员在被删除的代码中发现多项安全缺陷，包括PID 0xC2处理函数的栈缓冲区溢出、PID 0xED处理函数缺少边界检查导致的内存破坏，以及PID 0xC7处理函数中的硬编码密码。攻击者可利用相关缺陷触发ECU拒绝服务，其中PID 0xC2的内存破坏还在实验台上被验证可实现远程代码执行；PID 0xC7则可绕过认证并关闭牵引力控制。研究团队还发现SCI2 UART边沿中断处理代码存在潜在越界写入问题。实车测试中，特制J2497报文可导致EC80异常，引发ABS功能异常、动态转向助力丢失、车速表失效及自动换挡功能丧失。J2497通过车辆与挂车之间的12V辅助电源线传输PLC信号，攻击者可利用无线信号注入（CVE-2022-26131）或已被入侵的挂车远程信息处理设备触达该通信链路。研究涉及的六项召回编号为24V780000、24V818000、24V915000、25E073000、25E077000和25E078000，初期估算涉及约45万辆卡车及相关设备。研究指出，召回固件通过移除除必要LAMP/ABS事件处理之外的J1587报文解析路径，实际上也修复了这些安全漏洞；本次公开的均为已通过固件更新修复的问题，并非未修复的零日漏洞。"
+            },
+            "start_date": {
+                "month": "8",
+                "day": "6",
+                "year": "2026"
+            },
+            "group": "vulnerability"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://www.usenix.org/conference/usenixsecurity26/presentation/liu-yangyang\">Cloud-Native Carjacking - USENIX Security 2026</a>",
+                "credit": "<a href=\"\"></a>",
+                "url": "static/images/Cloud-Native Carjacking.png"
+            },
+            "text": {
+                "headline": "香港理工大学等研究团队批露，车联网授权缺陷可跨车辆解锁并读取哨兵视频",
+                "text": "2026年8月13日，香港理工大学、吉利汽车研究院及吉利大学的研究人员在第35届 USENIX Security Symposium 发表论文《Cloud-Native Carjacking: Fleet-wide Compromise via Telematics Authorization Failures》，披露多家汽车制造商车联网云平台存在跨车辆授权缺陷。研究团队选取三家主要OEM的五辆量产车开展测试，首先从一辆研究人员控制的种子车辆的车联网与通信天线模块（TCAM）进程内存中恢复mTLS客户端证书、私钥、MQTT用户名及密码、OAuth/SAS令牌和TLS会话材料等认证信息，再使用恢复的凭证建立合法的车云认证会话，并在MQTT主题、HTTPS请求资源标识及SMS控制消息中修改VIN等车辆标识，测试云端是否正确校验请求者身份与目标车辆资源之间的授权关系。<br/><br/>研究发现，多个平台存在认证身份与目标资源未严格绑定的问题。在MQTT通道中，研究人员利用主题访问控制不一致的问题，实现跨车辆订阅及控制，验证了远程解锁其他测试车辆；在HTTPS通道中，通过修改车辆标识访问其他车辆的哨兵模式（Sentry Mode）监控视频，后端未正确验证视频对象与请求账户之间的归属关系；在SMS回退通道中，部分车辆未充分验证发送方身份及命令与目标车辆之间的绑定关系，研究人员通过伪造短信控制命令验证了跨车辆解锁。一次受限于研究伦理的单小时被动MQTT观察中，单个已认证会话接收到涉及574个不同VIN的车辆遥测信息。研究披露过程中，OEM-A向研究团队表示，同一后端逻辑缺陷影响12款车型、约144万辆在用车辆。研究人员指出，相关问题的根因并非TLS或mTLS加密机制被破解，而是云端未对每个MQTT主题、HTTPS数据对象和控制命令实施严格的车辆级授权。厂商随后部署了MQTT主题ACL、HTTPS对象访问控制及短时有效预签名URL，并加强SMS发送方认证、消息时效性校验和防重放机制。"
+            },
+            "start_date": {
+                "month": "8",
+                "day": "12",
+                "year": "2026"
+            },
+            "group": "vulnerability"
+        },
+        {
+            "media": {
                 "caption": "<a href=\"http://pnzruro7syvwvefx5mpo2fhzi4jftgquynsqf3vy5x3no57yp2iz4nyd.onion/\">Panzer-Alpine-EU</a>",
                 "credit": "<a href=\"\"></a>",
                 "url": "static/images/Panzer-Alpine-EU.png"
@@ -3278,7 +3448,126 @@
             },
             "group": "event"
         },
-             {
+        {
+            "media": {
+                "caption": "<a href=\"https://metacrpttdfpbm4qoxzcrqqgr6e6zafpazgxm72knmujw2mwvi34rwad.onion/0AFC:d324eb14e08c4bdf0fbd780782154c5c2fda058a933274ac8c8eed1ead56dc51/0AFC:8620d66f79897a22a6019e28fdc56504de558f2466d4719dafcafb9526503fc3\">MetaEncryptor - Astemo</a>",
+                "credit": "<a href=\"https://docs.publicnow.com/viewDoc?filename=293757%5CEXT%5C46609C34EFBE4747EC074D438BE6D21DB1B34DB0_8B2F792B10F7D1A0EFB2CCADAF6F5889ED54CB4B.PDF\"></a>",
+                "url": "static/images/Metaencrypter-Astemo-2026.png"
+            },
+            "text": {
+                "headline": "汽车零部件供应商 Astemo 遭勒索组织MetaEncryptor攻击：18.1TB数据泄露",
+                "text": "2026年9月21日，勒索组织 MetaEncryptor 在其暗网泄露站点发布 Astemo, Ltd. 条目，声称已获取该公司的数据，并以公开泄露数据相威胁。勒索组织页面标示的数据量为18.109TB，并设置了30天期限。设定的数据赎回期限已过，MetaEncryptor公开了part1 15.23GB 数据，主要包括ADAS研发文档(设计文档、A2L文件、台账、版本释放规划等)。<br/><br/>2026年10月16日，Astemo发布官方声明，确认发生数据泄露事件。调查显示，一名承包商员工的系统账户遭第三方入侵，该账户原本具有访问Astemo数据共享云环境的权限，攻击者利用该账户访问云端并获取部分公司数据。Astemo确认，泄露信息涉及约350名员工、供应商人员及外部承包商等相关人员的业务联系信息，包括姓名、电子邮件地址、电话号码和组织信息。<br/><br/>Astemo是日本汽车零部件供应商，由日立与本田相关汽车零部件业务整合成立，业务涵盖电动化、车辆系统及摩托车业务，产品包括制动、转向、动力总成和ADAS相关系统，全球员工约8万人。"
+            },
+            "start_date": {
+                "month": "9",
+                "day": "21",
+                "year": "2026"
+            },
+            "group": "event"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://www.park24.co.jp/news/2026/09/web1.html\">Announce</a>",
+                "credit": "<a href=\"https://timescar-lawsuit.com/\">タイムズカー情報漏洩集団訴訟</a>",
+                "url": "static/images/times-car-leak.jpg"
+            },
+            "text": {
+                "headline": "Times Car共享租车泄露663万账号后续：超10万用户拟集体诉讼",
+                "text": "2026年9月25日9时07分左右，Park24子公司Times Mobility运营的共享租车服务Times Car的Web系统监测到来自外部的未授权访问，并于当日发布首份事件报告；9月26日，公司切断入侵路径及与攻击源的通信。公司确认约663万条个人信息可能泄露，包括姓名、住址、邮箱、电话号码及约146万张身份验证影像（以驾照照片为主），成为日本共享租车行业规模最大的泄露事件之一。<br/><br/>2026年10月23日前后，Park24公布补救方案：向身份验证影像泄露的受影响用户每人支付约3000日元慰问金，形式为现金或礼品券。受害者方面认为该方案过轻。10月26日，律师牧野悠树在东京记者会上宣布拟提起集体损害赔偿诉讼，索赔标准为身份验证影像泄露者每人5万日元、其他用户每人3万日元；诉讼网站登记人数已超过10万，预计2026年底前正式起诉。"
+            },
+            "start_date": {
+                "month": "9",
+                "day": "25",
+                "year": "2026"
+            },
+            "group": "event"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://github.com/xwtk/hmg_nemesis\">hmg_nemesis</a>",
+                "credit": "<a href=\"\"></a>",
+                "url": "static/images/HYUNDAI-NEMESIS-RESEARCH-eef765133b5e62f21a1baf7fa3c413a5db547533.png"
+            },
+            "text": {
+                "headline": "现代起亚Gen5W车机OTA升级程序存在验签前Root代码执行",
+                "text": "2026年9月27日，开发者 xwtk 在 GitHub 公开 NEMESIS 项目，面向现代、起亚及捷尼赛思部分搭载 Android 版 Gen5W（S5W_M）车机的车型。项目分析发现，现代汽车集团车机 OTA 升级程序(otaagentd/uagentd在 DSP OTA 更新的 MAP_PREPARE 阶段，会先从更新包中提取并执行 `troubleShooter` 脚本，之后才进行 RSA 签名元数据校验。研究人员在设备日志中确认，该脚本以 `uid=0(root) gid=1000(system)` 身份运行；即使后续因缺少签名元数据返回错误码 684，脚本此前执行的系统写入也不会自动回滚。<br/><br/>NEMESIS 利用该执行路径在车机 `/system` 分区安装 Root CLI、管理应用及启动钩子，提供特权命令执行、软件包管理、ADB 开启和 LivePatch 等功能。项目记录的底层执行路径在搭载 Telechips TCC803x、Android 4.4.2 的 Kia EV6 Gen5W 车机及 `260507` 固件上完成测试。项目兼容说明要求车机使用 Android 版 Gen5W、系统版本标识包含 `S5W_M`，且固件版本为 `250818` 或更新版本；`S5W_L` 不受支持。<br/><br/>项目后续增加了通过车机标准 USB 系统更新流程安装 NEMESIS 的方式，扩展了原有 DSP OTA 安装路径之外的适用场景。"
+            },
+            "start_date": {
+                "month": "9",
+                "day": "27",
+                "year": "2026"
+            },
+            "group": "vulnerability"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://www.calcalistech.com/ctechnews/article/c3qzmnfiw\">Colmobil ransomware attack - Calcalist/CTech</a>",
+                "credit": "<a href=\"\"></a>",
+                "url": "static/images/COLMOBIL-IMPORT-RANSOM-b08d7020a0804939158fa0744b41430c9a74ed4b.jpg"
+            },
+            "text": {
+                "headline": "以色列最大汽车进口商Colmobil遭SETTRA勒索,新车注册业务中断",
+                "text": "2026年10月14日，以色列最大汽车进口商 Colmobil 发现网络安全事件，并向客户及业务合作伙伴通报。事件导致公司部分业务受到影响，服务中心一度只能提供有限服务。以色列交通部随后暂停 Colmobil 访问政府车辆登记系统的权限，以控制事件影响。该系统是当地汽车进口商办理新车登记及相关税费核验的重要平台，连接中断后，Colmobil 的新车登记流程受到影响，部分订单及相关业务转为人工处理，新车交付也出现延迟。<br/><br/>10月28日，Calcalist/CTech 援引知情人士报道称，实施此次攻击的是勒索组织 SETTRA。该组织采用双重勒索方式，威胁在未获得赎金的情况下公开 Colmobil 客户个人信息，具体赎金金额未披露。另有业内消息称 Colmobil 已支付赎金，但公司拒绝对此置评。Colmobil 随后表示，公司已恢复全面运营，且没有信息被公开。报道未披露攻击者的初始入侵途径、具体受影响系统及数据外传规模。<br/><br/>Colmobil 是以色列主要汽车进口商，代理梅赛德斯-奔驰、现代、三菱、ORA 和 Jaecoo 等品牌。根据以色列汽车进口商协会数据，2026年前九个月，公司交付新车62,657辆，占当地新车市场的24.5%。"
+            },
+            "start_date": {
+                "month": "10",
+                "day": "14",
+                "year": "2026"
+            },
+            "group": "event"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"http://xjhmtitnrdrgzw4vmsghirdoo2fk35a3tzj4enlmah4pvehdspydsiyd.onion/blog\">DragonForce-ZHITO</a>",
+                "credit": "<a href=\"\"></a>",
+                "url": "static/images/DragonForce-Zhito Technology-2026.png"
+            },
+            "text": {
+                "headline": "挚途科技遭DragonForce勒索组织攻击: 113.66GB数据泄露",
+                "text": "2026年10月24日，DragonForce 勒索软件组织在其泄露站点发布中国商用车自动驾驶公司挚途科技(Zhito Technology)的受害者条目，声称窃取 113.66 GB 数据，并公开了所窃的文件。<br/><br/>挚途科技是智加科技（Plus.ai）与一汽解放2019年合资成立的商用车自动驾驶公司，曾助力一汽解放 J7 智能重卡量产落地。"
+            },
+            "start_date": {
+                "month": "10",
+                "day": "24",
+                "year": "2026"
+            },
+            "group": "event"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://news.dealershipguy.com/p/honda-in-outage-enters-second-day-leaving-dealers-without-critical-system-access\">Honda’s iN system back offline after technical issues, intermittent outages expected to continue</a>",
+                "credit": "<a href=\"\"></a>",
+                "url": "static/images/HONDA-IN-INCIDENT.jpg"
+            },
+            "text": {
+                "headline": "本田iN经销商系统因网络安全事件中断服务两天",
+                "text": "2026年10月27日，American Honda确认其面向经销商的核心业务平台iN（Interactive Network）涉及一起网络安全事件，并出于防护考虑主动将iN下线以配合调查。受影响范围覆盖本田与讴歌全美经销商及Powersports（动力运动）经销商。中断期间，经销商无法提交金融申请、查看召回警报与新激励信息、完成RDR（零售交付报告）、payoff查询与VIN查询；配件部门退回以Excel表格邮件下单的原始流程，部分经销商借助第三方配件查询网站与Lightspeed系统维持运营。10月29日早间，iN恢复上线，官方声明调查仍在进行。<br/><br/>本田官方发言人声明：“Honda recently identified a cybersecurity incident involving Honda's Interactive Network (iN). As a precaution, Honda took the iN offline to allow for a proper investigation and ensure the protection of our system. At this time, we have not identified evidence that customer information was accessed, and our investigation remains ongoing.” 即尚未发现客户信息被访问的证据，攻击性质、入侵途径与数据影响均未披露。行业媒体报道与经销商社区推测该事件与勒索攻击相关，但截至报告日尚无勒索组织认领。"
+            },
+            "start_date": {
+                "month": "10",
+                "day": "27",
+                "year": "2026"
+            },
+            "group": "event"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://ag.ny.gov/press-release/2026/attorney-general-james-secures-220-million-general-motors-selling-drivers\">Attorney General James Secures $220 Million from General Motors</a>",
+                "credit": "<a href=\"\"></a>",
+                "url": "static/images/attorney-general-james-secures-220-million-general-motors-selling-drivers.png"
+            },
+            "text": {
+                "headline": "通用汽车Smart Driver驾驶数据售卖案达成2.2亿美元和解",
+                "text": "2026年10月29日，纽约州总检察长 Letitia James 联合其他35个州及华盛顿特区的总检察长，与通用汽车（GM）达成总额2.2亿美元的多州和解，以解决其未经消费者有效同意收集、出售驾驶行为及位置数据的相关指控。其中，纽约州获得12,054,341美元。相关调查涉及 GM 2016年至2024年运营的 Smart Driver 项目，该项目通过车联网服务记录用户的驾驶行为，包括每次行程的起止时间、行驶频次、急刹车、急加速及超速情况。纽约州有超过70万名车主加入该项目。<br/><br/>GM 将相关驾驶数据提供给 Verisk 和 LexisNexis 等数据经纪商，后者进一步向保险公司提供相关数据，用于驾驶行为分析及保险产品定价。相关数据包含可识别个人身份的行程和驾驶信息。调查还指出，GM 在部分经销商销售环节将 OnStar 与 Smart Driver 注册流程合并，部分经销商员工未经车主同意便代为接受服务条款；2020年至2024年，GM 还通过奖金和经销商排名激励员工增加用户注册数量。此外，OnStar App 曾错误地向超过37万名用户显示其未加入 Smart Driver，但 GM 实际仍在收集和共享这些用户的数据。GM 后续取消了这些用户的项目注册，但相关历史数据仍留在数据经纪商及保险公司处。<br/><br/>和解要求 GM 在收集或共享消费者驾驶及位置数据前取得明确、主动的授权，并建立内部及第三方数据隐私评估机制，同时加强经销商监督与员工培训。GM 需向参与和解的各州支付2.2亿美元，并落实相关数据保护要求。该和解协议不构成 GM 对调查指控及法律责任的承认，也不直接向受影响消费者提供个人赔偿。GM 已于2024年停止 Smart Driver 项目。"
+            },
+            "start_date": {
+                "month": "10",
+                "day": "29",
+                "year": "2026"
+            },
+            "group": "event"
+        },
+        {
             "media": {
                 "caption": "<a href=\"https://www.autonews.ru/news/6ae87edd9a79478d050ecab3\">Autonews</a>",
                 "credit": "<a href=\"\"></a>",
@@ -3294,7 +3583,109 @@
                 "year": "2026"
             },
             "group": "event"
-    },
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://github.com/coopermarino/2022-cerato-au-jailbreak\">coopermarino/2022-cerato-au-jailbreak</a>",
+                "credit": "<a href=\"\"></a>",
+                "url": "static/images/2022-cerato-au-jailbreak.png"
+            },
+            "text": {
+                "headline": "起亚Cerato Gen5W车机安全研究公开，披露USB媒体解析漏洞及固件更新缺陷",
+                "text": "2026年11月4日，GitHub用户 coopermarino 公开针对2022款起亚 Cerato 澳大利亚版 LGE Gen5W 车机的安全研究，涉及 Intel Apollo Lake x86-64 平台及 Linux 4.1.27 内核。研究人员共列出15项安全问题，包括3个媒体解析零日、多个已公开 CVE，以及固件升级链、加密密钥和证书管理方面的缺陷。<br/><br/>媒体解析方面，lms_asf.so 中发现3个零日漏洞，可通过 USB 存储设备中的特制 WMA 文件触发。其中，整数下溢问题可能形成约4GB的堆溢出写入原语；结合另一处堆越界读取，研究人员提出了进一步实现代码执行的利用路径。由于媒体扫描服务以 root 权限运行，相关漏洞具有较高影响，研究人员已在实车验证可触发服务崩溃循环。此外，车机使用的 libebml 1.3.4 存在 CVE-2021-3405、CVE-2023-52339 和 CVE-2019-13615；GStreamer ASF 解复用器还涉及 CVE-2026-2920，CVSS 7.8。<br/><br/>固件升级链方面，研究人员列出6项相关问题，包括解密数据先于 RSA 验签结果输出、签名校验与文件提取之间存在约15秒 TOCTOU 窗口，以及固件 AES-128-CBC 密钥在多个 Gen5W 主机间共享。其中，CVE-2023-26246 涉及哈希校验失败后仍进入普通 USB 升级流程；研究人员认为，结合相关缺陷可能实现未授权固件修改及 Root 权限获取。此外，研究还发现13个子升级器缺少常规密码学完整性校验、内核镜像更新缺少签名验证，以及固件中包含 Android Auto 相关 RSA 私钥和证书，可能影响车机更新安全及车机与手机之间的会话认证。"
+            },
+            "start_date": {
+                "month": "11",
+                "day": "4",
+                "year": "2026"
+            },
+            "group": "vulnerability"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://www.jjckb.cn/20261107/86b7f13c7ba94de4855b0c6bbe467248/c.html\">多家车企辟谣虚假“召回”短信</a>",
+                "credit": "<a href=\"\"></a>",
+                "url": "static/images/MULTI-RECALL-FRAUD-29e306518b5bd6a228f4c55f5d64d8b4f0be29ba.jpeg"
+            },
+            "text": {
+                "headline": "中国多家车企遭冒名发送虚假召回通知，警方通报涉及20余个品牌",
+                "text": "2026年11月以来，中国多地出现冒充车企发布虚假车辆召回通知的诈骗活动，涉及比亚迪、大众、宝马、丰田、奥迪、长城、极氪、理想、小米汽车等20余个汽车品牌。诈骗分子通过普通短信、iMessage等渠道发送伪造的《车辆召回通知》，谎称车辆存在气囊、制动或转向等安全隐患，并使用伪造的企业印章、监管部门信息及召回文件，附带钓鱼链接或二维码。部分信息包含车主姓名、车牌号等个人及车辆信息，以“2小时内办理”“逾期取消质保”等话术制造紧迫感，诱导车主提交个人信息、银行卡信息及验证码。<br/><br/>11月5日至6日，大众、理想、宝马、比亚迪等多家车企陆续发布声明或预警，否认相关召回通知的真实性。比亚迪新闻打假办公室于11月6日提醒车主警惕假冒《车辆召回通知》的诈骗信息。11月13日，北京警方通报称，被冒用的汽车品牌已超过20家，并披露有车主因点击虚假召回链接、下载会议软件并开启屏幕共享，遭诈骗分子诱导转账，损失超过27万元。诈骗活动涉及的车主个人及车辆信息具体泄露渠道尚未明确。"
+            },
+            "start_date": {
+                "month": "11",
+                "day": "6",
+                "year": "2026"
+            },
+            "group": "event"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://samcurry.net/forgerock\">Hacking ForgeRock - Sam Curry</a>",
+                "credit": "<a href=\"\"></a>",
+                "url": "static/images/banner-crayon.webp"
+            },
+            "text": {
+                "headline": "Sam Curry披露两家车企ForgeRock身份系统漏洞链，可远程解锁并启动车辆",
+                "text": "2026年11月7日，安全研究员 Sam Curry 与 Shubham Shah 公开针对两家未具名汽车制造商联网车身份认证系统的安全研究。两家车企均使用 ForgeRock Access Management 和 OpenIDM 管理车主账户及登录认证。研究人员发现，公网 WAF 与后端 Java Servlet 容器对 URL 路径的解析存在差异，可通过编码斜杠、路径参数等方式绕过访问限制，访问原本隐藏的 Apache Felix Web 控制台；该控制台仍使用默认的 `admin:admin` 凭证。随后，研究人员利用 ConfigMgr 配置 OpenIDM 调度任务，注入 Groovy 脚本，在身份管理服务进程中安装 OSGi Bundle，最终实现生产服务器命令执行。<br/><br/>获得服务器执行能力后，研究人员从进程环境中提取 OpenIDM 管理员凭证，通过本地接口查询和修改车主账户信息，包括更换邮箱和密码，再完成正常 ForgeRock 登录及 OAuth 令牌交换，取得与官方车主 App 同等权限的访问令牌。利用该令牌，研究人员能够读取车辆位置、遥测及账户信息，并调用车联网 API 发送远程控制指令。研究人员在美国真实账户和车辆上完成了完整链路验证，实际确认车辆车门解锁、发动机启动及后续停止和锁车操作。两家车企在收到报告后约两小时内完成修复，并轮换受影响凭证。研究未公开两家车企名称。"
+            },
+            "start_date": {
+                "month": "11",
+                "day": "7",
+                "year": "2026"
+            },
+            "group": "vulnerability"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://nexuswebsecurity.com/sgs-data-breach\">SGS Data Breach - Nexus Web Security</a>",
+                "credit": "<a href=\"\"></a>",
+                "url": "static/images/SGS-Data-Breach_-French-Vehicle-Inspection-Alert.webp"
+            },
+            "text": {
+                "headline": "SGS法国车检网络数据库被挂牌出售:96GB/约2270万人数据",
+                "text": "2026年11月8日，网络犯罪论坛用户 ChimeraZ 发布数据出售帖，声称掌握来自瑞士检验认证集团 SGS 法国车辆检测业务的数据，并提供部分样本。卖家宣称数据文件约96GB、包含约2.59亿条记录，涉及约9080万辆车、7470万次检测及约2270万人，数据时间跨度约18年；涉及姓名、住址、邮箱、电话、车牌号、VIN、车辆品牌型号、里程及检测日期等信息。样本中暂未发现密码或银行账户信息。上述数据规模及字段均来自卖家声明和样本分析，尚未得到独立验证，记录条数也不等同于实际受影响人数。<br/><br/>11月14日，SGS确认其在线预约管理系统发生网络安全事件，并向客户发送数据事件通知；可能涉及客户姓名、地址、邮箱、电话及车辆登记号码。11月17日，《世界报》（Le Monde）进一步报道了该事件，指出受影响业务涉及 Sécuritest、Auto Sécurité France 和 Vérif’Autos 等检测网络。SGS尚未公布实际受影响人数，也未确认卖家所称的数据规模。另据公开报道，车辆预约软件供应商 Auto-Planning 也发生独立数据泄露事件并确认遭到攻击，但目前没有证据证明该事件与SGS数据出售帖中的数据具有直接关联。攻击者获取数据的具体途径及数据泄露范围仍有待调查。<br/><br/>SGS（Société Générale de Surveillance）是一家总部位于瑞士的国际检验、检测与认证集团，在全球多个国家和地区设有实验室及业务机构。SGS法国（SGS France）是其在法国的业务机构，业务涵盖工业、汽车、能源、环境及消费品等领域。在法国汽车检测市场，SGS通过 Auto Sécurité、Sécuritest 和 Vérif’Autos 三个品牌运营车辆技术检测网络，拥有近2000个检测中心，是当地主要的汽车检测服务提供商之一。"
+            },
+            "start_date": {
+                "month": "11",
+                "day": "8",
+                "year": "2026"
+            },
+            "group": "event"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://nsec.sjtu.edu.cn/publications/2026/CCS_26a_Yanbo_IVIHunter_camera_ready.pdf\">Head Unit at Risk - ACM CCS 2026</a>",
+                "credit": "<a href=\"\"></a>",
+                "url": "static/images/CCS-IVIHUNTER-RESEARCH-6682a402246c09b839a71c21e6c67de029bda9df.png"
+            },
+            "text": {
+                "headline": "IVIHunter研究披露车机跨域攻击路径：实现比亚迪车辆状态监控与ADAS功能干预",
+                "text": "2026年11月，上海交通大学NSEC实验室团队在 ACM CCS 2026 发表论文《Head Unit at Risk: Cross-Domain Attacks via In-Vehicle Infotainment Systems》，提出车载信息娱乐系统跨域安全分析工具 IVIHunter。研究人员从维修渠道获取四款车机，包括比亚迪秦Plus DiLink 3.0、宋Plus DiLink 4.0、领克06 LYNK OS L，以及基于 Android Automotive OS 12L 的车机，在不依赖整车实物的条件下，对车机中的系统级车控应用进行逆向分析，并结合自动化界面操作和 CAN 流量分析，识别出230项车辆控制功能及629条对应 CAN 报文。比亚迪车机涉及智能进入、能量、底盘、车身和发动机等控制域。<br/><br/>研究团队在比亚迪秦Plus车机上验证了两类攻击路径：一是利用未受保护的 CanDataCollectService 广播接口，修改车辆数据上传地址，并结合未加密的 HTTP 配置通信实施中间人攻击，实现对车辆状态信息的远程监控；二是在获得车机特权后，通过分析车控应用调用链定位隐藏的 ADAS 控制接口，利用 Java 反射机制干预智能巡航、车道保持和自动紧急制动等驾驶辅助功能，涉及10项功能。<br/><br/>研究涉及两个已公开 CVE：**CVE-2025-28169（CVSS 8.1）** 对应比亚迪秦 PLUS DM-i DiLink OS 3.0 向厂商云端发送广播时未加密，攻击者在具备网络中间人条件时可拦截或篡改通信；**CVE-2024-54728（CVSS 6.5）** 对应车机系统日志访问控制不当，未授权攻击者可访问 Logcat 日志，可能造成日志中的敏感信息泄露。前者涉及云端通信安全，后者涉及系统日志访问控制，两者并非 CAN 协议本身的漏洞。研究团队公开了 IVIHunter 的部分实现代码，包括 AppAnalyzer（车控应用静态分析与反向切片）和 AutoTrigger（车控功能自动触发及报文提取）两个模块。"
+            },
+            "start_date": {
+                "month": "11",
+                "day": "15",
+                "year": "2026"
+            },
+            "group": "vulnerability"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-02\">Elecbrakes EB2, VM1, ELBC2000</a>",
+                "credit": "<a href=\"https://elementdigital.com.au/blog/brake-check-trailer-brakes-over-bluetooth/\">Brake Check: Hijacking Trailer Brakes Over Bluetooth</a>",
+                "url": "static/images/brake-check-trailer-brakes-over-bluetooth.DnATki-Y_CCfUk.webp"
+            },
+            "text": {
+                "headline": "Element Digital 披露 Elecbrakes拖车制动控制器蓝牙安全漏洞：无需认证即可远程触发和调节制动",
+                "text": "2026年11月19日，澳大利亚安全研究团队 Element Digital 的 Patrick Forck 和 Jeremy McCarthy 公开 Elecbrakes 拖车制动控制器安全研究，披露 EB2、VM1 和 ELBC 2000 三款产品存在蓝牙控制认证、命令重放及固件更新安全问题。研究最初源于研究人员发现车载遥控器在行驶过程中意外连接到附近其他拖车的制动控制器，随后通过逆向分析 Android App，识别出设备47个 BLE GATT 特征，并使用 Chrome Web Bluetooth 构建测试工具，分析其无线控制协议。<br/><br/>Elecbrakes 制动控制接口无需蓝牙配对、PIN 或身份认证，任何处于通信范围内的蓝牙设备均可向控制器写入4字节命令，直接触发拖车制动，并通过其中的力度参数调节制动力。研究人员在自有设备及封闭道路上完成实车验证，确认不同力度参数会产生明显不同的制动效果，最大力度指令可显著增加拖车减速度。研究还发现，控制命令缺少序列号、随机数和会话令牌等重放保护机制，设备会跨连接保留最后一次控制命令；攻击者可读取并重放此前的命令。此外，固件更新流程主要依赖 CRC32 校验，缺少可见的数字签名机制，更新握手使用固定值，解密密钥则包含在手机 App 中。不过，研究人员没有实际刷入篡改固件，固件持久化攻击尚未得到实机验证。相关问题对应三个 CVE：<br/>· CVE-2026-96805（CVSS 9.6）为关键制动控制功能缺少身份认证，可未经授权触发、调节或释放制动；<br/>· CVE-2026-125273（CVSS 9.6）为缺少命令重放和完整性保护；<br/>· CVE-2026-124281（CVSS 6.1）为固件更新通道保护不足，可能导致未授权固件修改。<br/><br/>研究于2026年5月18日向厂商报告，Elecbrakes于7月6日为 EB2 发布3.0.4.4.3固件、为 VM1 发布1.3.4.2.1固件，通过认证、加密及绑定连接保护制动控制接口，用户需通过手机 App 主动更新。厂商后续确认已停售的 ELBC 2000 同样受到影响，但截至研究公开时尚无修复方案。CISA 于11月19日同步发布安全公告 ICSA-26-323-02。"
+            },
+            "start_date": {
+                "month": "11",
+                "day": "19",
+                "year": "2026"
+            },
+            "group": "vulnerability"
+        },
         {
             "media": {
                 "caption": "<a href=\"http://incptbug3ziqym4rhgsj7h7hbpzt3v4ympcf42gsdb5haqq237fziaad.onion/\">AutoZone-Inception</a>",
@@ -3331,6 +3722,40 @@
         },
         {
             "media": {
+                "caption": "<a href=\"https://hardwear.io/talks/zero-click-full-chain-rce-in-volkswagen-transporter-t6-1-from-bluetooth-baseband-to-application-processor/\">Zero-Click Full Chain RCE in Volkswagen Transporter T6.1: From Bluetooth Baseband to Application Processor</a>",
+                "credit": "<a href=\"\"></a>",
+                "url": "static/images/zero-click-full-chain-rce-in-volkswagen-transporter-t6-1.png"
+            },
+            "text": {
+                "headline": "大众Transporter T6.1零点击远程代码执行：从蓝牙基带到应用处理器",
+                "text": "2026年11月20日，Hardwear.io NL 2026公布了PCA Cyber Security高级安全研究员Mikhail Evdokimov的议题《Zero-Click Full Chain RCE in Volkswagen Transporter T6.1: From Bluetooth Baseband to Application Processor》。该研究在大众Transporter T6.1车机上构建了一条无需用户交互的远程利用链：首先在蓝牙基带内实现任意代码执行，随后从基带横向移动至应用处理器并取得root权限，最终完全控制车机。<br/><br/>漏洞始于蓝牙基带的MTU窗口缺陷，经Pool对象溢出与任意地址分配实现基带代码执行，再利用基带与应用处理器之间的协议缓冲区溢出取得车机root权限。整个利用过程无需用户点击、配对确认或物理接触。"
+            },
+            "start_date": {
+                "month": "11",
+                "day": "20",
+                "year": "2026"
+            },
+            "group": "vulnerability"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://pcacybersecurity.com/resources/advisory/vulnerabilities-in-vw-id4-meb-icas3-infotainment\">Vulnerabilities in Volkswagen ID.4 MEB ICAS3 Infotainment</a>",
+                "credit": "<a href=\"https://pcacybersecurity.com/files/8358952b-6cfe-4afb-87cb-575c376e0961\">HEAD UNIT TAKEOVER WITH PHYSICAL IMPACT ON MODERN EVS - Nullcon Berlin 2026</a>",
+                "url": "https://youtu.be/5JVYiwI7X8M"
+            },
+            "text": {
+                "headline": "PCA披露大众ID.4车机ICAS3七个漏洞与QNX root利用链",
+                "text": "2026年12月1日，PCA Cyber Security 公开 Volkswagen ID.4（2021 年款，MEB 平台）车机 ICAS3 的 7 个漏洞，编号 PCA_ID4_005 至 PCA_ID4_011，按厂商评级为 3 个 High、4 个 Medium，最高 CVSS 8.2。ICAS3 是 MEB 平台的中央信息娱乐域控制器，由 LG Electronics 制造，评估固件为 0561；系统采用 QNX Hypervisor 托管 AGL Linux 虚拟机，蓝牙与 Apple CarPlay 服务均运行在 AGL 虚拟机内。PCA 于 2024 年 6 月向大众 CSIRT 提交报告；大众表示补丁发布将持续至 2026 年 8 月并请求推迟披露，PCA 同意延后至 2026 年第三季度，研究随后在 Nullcon Berlin 2026 与 escar EU 2026 发表，CVE 申请于 2026 年 8 月提交 ASRG，截至公告发布尚未分配编号。<br/><br/>PCA 将 7 个漏洞与 PerfektBlue 披露的 4 个 OpenSynergy BlueSDK 蓝牙漏洞串成完整利用链。蓝牙近场或 CarPlay USB（该路径因缓解措施未完成）进入 AGL 虚拟机后，经空 root 口令提权、借 HMI 启动脚本写权限实现持久化，再通过 displaymgr 截图接口的命令注入逃逸至宿主 QNX，最后利用可写的 tcpsniff 配置提升至 root 并完全控制宿主。演示影响包括实时追踪车辆位置与速度、劫持屏幕显示、经车内麦克风窃听并录制座舱音频、读取配对手机短信与通讯录、操纵文本转语音语音助手，以及控制天窗、暖风与雨刮等车身部件。<br/><br/>· PCA_ID4_005：QNX 宿主 displaymgr 服务，CWE-20 输入验证不当，CVSS 8.2（High）。截图接口未净化 filename 参数，经 system() 形成命令注入，实现 AGL→QNX 虚拟机逃逸。<br/>· PCA_ID4_006：QNX 宿主 MgrLog/TCPSniffer 链路，CWE-276 默认权限不当，CVSS 7.8（High）。tcpsniff.conf 对 mgrlog 组可写，经 root 所有的 tcpdump 解析配置执行注入命令，完成 displaymgr→root 提权。<br/>· PCA_ID4_007：AGL 虚拟机 VW HMI，CWE-276 默认权限不当，CVSS 6.7（Medium）。HMI 启动脚本 runHMI.sh 可写，注入命令随 IVI 重启重复执行，实现持久化。<br/>· PCA_ID4_008：AGL 虚拟机本地账户，CWE-258 空口令，CVSS 7.8（High）。/etc/shadow 中 root 口令为空，可经 su 提权至 AGL root。<br/>· PCA_ID4_009：CarPlay iAP2 USB 协议栈，CWE-121 栈缓冲区溢出，CVSS 6.6（Medium）。LinkKey 参数缺少长度校验，复制到栈缓冲区时溢出。<br/>· PCA_ID4_010：CarPlay iAP2 USB 协议栈，CWE-120 缓冲区复制未校验长度，CVSS 6.6（Medium）。USB TransportID 触发堆溢出，BT TransportID 触发栈溢出。<br/>· PCA_ID4_011：CarPlay iAP2 USB 协议栈，CWE-125 越界读取，CVSS 5.9（Medium）。参数长度字段可大于实际报文，序列化时越界读取，泄露 iAP2 进程内存。"
+            },
+            "start_date": {
+                "month": "12",
+                "day": "1",
+                "year": "2026"
+            },
+            "group": "vulnerability"
+        },
+        {
+            "media": {
                 "caption": "<a href=\"http://aoqinwwrizxbrwm3qb6l4jzgujgmcetp4jaug7fqylbf3xcwqwzvbuid.onion/\">Aoqin-GaoFa<a>",
                 "credit": "<a href=\"\"></a>",
                 "url": "static/images/Gaofa-AOQIN-202612.png"
@@ -3359,6 +3784,40 @@
             "start_date": {
                 "month": "12",
                 "day": "4",
+                "year": "2026"
+            },
+            "group": "event"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://m-en.yna.co.kr/view/AEN20261207004054320\">LG Energy Solution production halt - Yonhap</a>",
+                "credit": "<a href=\"https://www.koreatimes.co.kr/business/tech-science/20261207/lg-energy-solution-suspends-global-production-operations-after-cyberattack\">LG Energy Solution suspends global production after cyberattack</a>",
+                "url": "static/images/LG-cyberattack.png"
+            },
+            "text": {
+                "headline": "LG新能源遭网络攻击致6国15处工厂停产，全部生产基地约87小时内恢复",
+                "text": "2026年12月6日凌晨，韩国动力电池制造商 LG新能源（LG Energy Solution，LGES）检测到外部网络攻击。为防止攻击扩散，公司主动关闭相关网络系统，并暂停全球生产基地的生产活动，涉及韩国、中国、美国、加拿大、波兰和印度尼西亚6个国家的15处工厂，包括韩国梧仓1、2厂。12月7日，公司向韩国交易所提交生产中断公示，披露受影响生产业务对应的2025年营收为7.66万亿韩元，占当年合并营收23.67万亿韩元的32.4%。该数字为相关业务的营收规模，并非网络攻击造成的经济损失。<br/><br/>生产恢复工作分阶段进行：12月7日，7处工厂完成系统检查并恢复生产，随后恢复数量增至10处；12月8日增至13处；12月9日，最后一处中国工厂恢复运行，全球15处工厂全部复产。从12月6日发现攻击到12月9日全部恢复，生产中断持续约87小时。LG新能源表示，已向韩国互联网振兴院（KISA）报告事件，并因怀疑涉及勒索软件而展开调查，但尚未确认具体攻击类型。公司初步调查未发现技术资料或信息被盗，也未发现工厂控制权遭到夺取。<br/><br/>此外，LG集团旗下IT服务企业LG CNS同期在其为部分关联公司运营的云PC环境中发现疑似入侵迹象，随即隔离相关系统并暂停部分员工的云PC访问。攻击者身份、入侵路径及最终取证结论尚未公布。"
+            },
+            "start_date": {
+                "month": "12",
+                "day": "6",
+                "year": "2026"
+            },
+            "group": "event"
+        },
+        {
+            "media": {
+                "caption": "<a href=\"https://www.mt.co.kr/industry/2026/12/11/2026121117270828822\">Kia Shop 90만 고객 정보 유출 - Money Today</a>",
+                "credit": "<a href=\"https://finance.biggo.com/news/01a90687-ee54-4455-bc60-a42f7adf93c5\">Fallout from NHN Cloud Hack Reaches South Korea's Kia Shop: Data of 900,000 Customers Leaked, Including Vehicle Identification Numbers</a>",
+                "url": "static/images/Kia Shop-NHN-attack.webp"
+            },
+            "text": {
+                "headline": "起亚Kia Shop遭网络攻击，约90万客户个人及车辆信息泄露",
+                "text": "2026年12月11日，负责起亚线上商城 Kia Shop 系统运营的 NHN Commerce 向客户发送个人信息泄露通知。根据 NHN Commerce 的通知及韩国媒体 Money Today 报道，攻击者通过云服务商的服务器运营设施非法访问 Kia Shop 服务器，导致约90万名客户的个人信息及车辆相关数据外泄。<br/><br/>Kia Shop 系统服务器遭非法访问的时间为12月4日18时54分至12月5日19时36分。调查发现，12月4日19时16分至19时17分，攻击者从 Kia Shop 数据库提取了个人信息；同日23时29分至次日7时31分，相关数据被传输出去。NHN Commerce 于12月6日22时09分收到云服务商的安全事件通知，并于12月9日9时15分确认个人信息已经外泄，随后于12月11日向客户发送通知。<br/><br/>泄露信息包括会员ID、登录ID、姓名、联携信息（CI）、会员管理编号、客户编号、Shopby会员编号、会员类型、昵称及其修改记录；车辆相关信息则包括车架号（VIN）、车牌号、车辆名称、车型代码、合同编号和车辆出库时间等。此次泄露将客户身份信息与车辆识别、购买及交付信息关联在一起，可能增加针对车主的精准冒名、诈骗和钓鱼风险。<br/><br/>此次事件属于 NHN Cloud 安全事件影响范围的进一步扩大。同一云服务安全事件此前还涉及 NHN Payco，约570万名个人会员及36万名商户会员信息受到影响，韩国 SK Telecom 的 T'deal 服务也报告了客户信息泄露。公开报道指出，此次事件影响的是 NHN Cloud 托管的 Kia Shop 系统，尚无证据表明起亚自有信息系统遭到直接入侵。NHN Commerce 表示已采取攻击IP封禁、受影响服务器隔离、系统检查及相关认证信息更换等措施，并向有关机构报告事件。"
+            },
+            "start_date": {
+                "month": "12",
+                "day": "11",
                 "year": "2026"
             },
             "group": "event"
